@@ -1,0 +1,6 @@
+export class GetSuggestionsQuery {
+  constructor(
+    public readonly workspaceId: string,
+    public readonly userId: string,
+  ) {}
+}

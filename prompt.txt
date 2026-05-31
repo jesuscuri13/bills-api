@@ -1,0 +1,146 @@
+Implementar módulo de portafolio de inversiones en el API.
+  ## Contexto
+  App de finanzas personales (NestJS + Prisma). Cada workspace puede tener un portafolio
+  de activos de inversión. El frontend mostrará una página /app/portfolio con resumen
+  y lista de posiciones.
+
+  ## Modelos Prisma a agregar
+
+  ```prisma
+  model Holding {
+    id               String   @id @default(cuid())
+    workspaceId      String
+    workspace        Workspace @relation(fields: [workspaceId], references: [id])
+
+    name             String
+    ticker           String?          // símbolo: "AAPL", "BTC", "IFS.LM"
+    type             HoldingType
+    currency         String   @default("PEN")  // moneda de la posición
+
+    shares           Decimal          // cantidad de unidades/acciones
+    avgPriceCents    Int              // precio promedio de compra (centavos)
+    currentPriceCents Int             // precio actual (actualizado manualmente)
+
+    notes            String?
+    color            String?          // color para identificación visual
+
+    createdAt        DateTime @default(now())
+    updatedAt        DateTime @updatedAt
+
+    transactions     HoldingTransaction[]
+  }
+
+  enum HoldingType {
+    STOCK
+    ETF
+    MUTUAL_FUND
+    CRYPTO
+    BOND
+    REAL_ESTATE
+    CASH
+    OTHER
+  }
+
+  model HoldingTransaction {
+    id          String   @id @default(cuid())
+    holdingId   String
+    holding     Holding  @relation(fields: [holdingId], references: [id], onDelete: Cascade)
+
+    type        HoldingTxType
+    date        String           // ISO date YYYY-MM-DD (fecha del usuario)
+    shares      Decimal          // positivo = compra/dividendo, negativo = venta
+    priceCents  Int              // precio por unidad en centavos
+    note        String?
+
+    createdAt   DateTime @default(now())
+  }
+
+  enum HoldingTxType {
+    BUY
+    SELL
+    DIVIDEND          // recibir dividendo en efectivo (shares = 0, priceCents = monto total)
+    SPLIT             // stock split (ajuste de shares sin costo)
+  }
+
+  Endpoints a implementar
+
+  GET    /workspaces/:wsId/portfolio/summary
+  GET    /workspaces/:wsId/portfolio/holdings
+  POST   /workspaces/:wsId/portfolio/holdings
+  PATCH  /workspaces/:wsId/portfolio/holdings/:id
+  DELETE /workspaces/:wsId/portfolio/holdings/:id
+
+  POST   /workspaces/:wsId/portfolio/holdings/:id/transactions
+  DELETE /workspaces/:wsId/portfolio/holdings/:id/transactions/:txId
+
+  DTOs de respuesta
+
+  HoldingDto
+
+  {
+    id:                   string
+    workspaceId:          string
+    name:                 string
+    ticker:               string | null
+    type:                 HoldingType
+    currency:             string
+    shares:               number           // decimal
+    avgPriceCents:        number
+    currentPriceCents:    number
+    costBasisCents:       number           // computed: shares * avgPriceCents
+    currentValueCents:    number           // computed: shares * currentPriceCents
+    unrealizedGainCents:  number           // computed: currentValue - costBasis
+    unrealizedGainPct:    number           // computed: (gain / costBasis) * 100
+    notes:                string | null
+    color:                string | null
+    createdAt:            string
+    updatedAt:            string
+  }
+
+  PortfolioSummaryDto
+
+  {
+    totalValueCents:        number    // suma currentValueCents de todos los holdings
+    totalCostBasisCents:    number    // suma costBasisCents
+    totalUnrealizedGainCents: number
+    totalUnrealizedGainPct:   number
+    holdingCount:           number
+    currency:               string    // moneda del workspace
+  }
+
+  CreateHoldingDto
+
+  {
+    name:              string   // requerido
+    ticker?:           string
+    type?:             HoldingType   // default STOCK
+    currency?:         string        // default moneda del workspace
+    shares:            number        // requerido, > 0
+    avgPriceCents:     number        // requerido, precio promedio de compra
+    currentPriceCents: number        // requerido, precio actual conocido
+    notes?:            string
+    color?:            string
+  }
+
+  CreateHoldingTransactionDto
+
+  {
+    type:       HoldingTxType
+    date:       string     // YYYY-MM-DD
+    shares:     number     // 0 si es DIVIDEND
+    priceCents: number     // precio por unidad, o monto total si DIVIDEND
+    note?:      string
+  }
+
+  Tras BUY/SELL, recalcular shares y avgPriceCents del holding.
+  SELL reduce shares; no modifica avgPriceCents.
+  BUY actualiza avgPriceCents = (costoBásisAnterior + shares*precio) / nuevasShares totales.
+  DIVIDEND no modifica shares ni avgPrice.
+
+  Guard / Permisos
+
+  Mismo patrón que /workspaces/:id/goals — verificar que workspaceId pertenezca al usuario autenticado.
+
+  Nota importante
+
+  Seguir el patrón NestJS existente: módulo / controller / service / handler. Ver cómo está implementado el módulo de goals o milestones como referencia de estructura.

@@ -1,0 +1,28 @@
+ya vi y el correo que envías está bien, pero envía desde noreply@resend.dev, pero me     gustaría que aparezca que estoy enviando desde el correo                               
+  noreply@chocolatestambopata.com y también que en el enviado por aparezca               
+  chocolatestambopata.com y de igual forma en firmado por. Eso se puede?                 
+                                                                                         
+● Sí, pero requiere un paso en Resend primero. Déjame ver cómo está configurado el       
+  servicio de email actualmente.         
+                                                                                         
+  Read 1 file (ctrl+o to expand)                   
+                                                                                         
+● El código ya está preparado para usar tu dominio — cuando WEBAUTHN_RP_ID no es           localhost, usa ese dominio como sender. El problema es que Resend necesita verificar   
+  que el dominio te pertenece antes de permitirte enviar desde él.                       
+                                                                                           Pasos:                                                                                 
+                                                                                           1. Verificar el dominio en Resend                         
+  - Entra a https://resend.com/domains
+  - Clic en Add Domain → escribe chocolatestambopata.com
+  - Resend te dará registros DNS para agregar (SPF, DKIM, y opcionalmente DMARC)
+  - Agrégalos en el panel de tu proveedor de dominio (GoDaddy, Cloudflare, etc.)
+  - Vuelve a Resend y clic en Verify — puede tardar unos minutos en propagar
+
+  2. Actualizar tu .env
+  WEBAUTHN_RP_ID="chocolatestambopata.com"
+
+  Con eso el servicio automáticamente enviará desde Aura Finance
+  <noreply@chocolatestambopata.com> y los headers de "enviado por" y "firmado por"
+  mostrarán chocolatestambopata.com.
+
+  ▎ El "firmado por" (DKIM) aparece cuando el dominio tiene el registro DKIM activo —
+  ▎ Resend lo incluye en los DNS que te proporciona.

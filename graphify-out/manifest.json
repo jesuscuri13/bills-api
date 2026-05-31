@@ -1,0 +1,2852 @@
+{
+  "D:\\2022\\git\\bills\\api.bills\\src\\app.module.ts": {
+    "mtime": 1778383523.3537247,
+    "ast_hash": "047fb079c1d31e5421e08e9377a6fc43",
+    "semantic_hash": "047fb079c1d31e5421e08e9377a6fc43"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\main.ts": {
+    "mtime": 1777834167.1262858,
+    "ast_hash": "698671e96dcd9daf349cfd37807bd76d",
+    "semantic_hash": "698671e96dcd9daf349cfd37807bd76d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\common.module.ts": {
+    "mtime": 1777759223.1430502,
+    "ast_hash": "d066cdfac234164a896b7ed033bf7691",
+    "semantic_hash": "d066cdfac234164a896b7ed033bf7691"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\domain\\exceptions\\index.ts": {
+    "mtime": 1776719151.9361084,
+    "ast_hash": "d1467878cab8a10fe6b9db69593ed77c",
+    "semantic_hash": "d1467878cab8a10fe6b9db69593ed77c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\domain\\exceptions\\invalid-argument.exception.ts": {
+    "mtime": 1776719151.5000083,
+    "ast_hash": "0d0e6fc16d8fed44b7195f10e55af83b",
+    "semantic_hash": "0d0e6fc16d8fed44b7195f10e55af83b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\infrastructure\\index.ts": {
+    "mtime": 1777132063.2033036,
+    "ast_hash": "6faea63a232523ecdff4120a0a83919c",
+    "semantic_hash": "6faea63a232523ecdff4120a0a83919c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\infrastructure\\prisma\\index.ts": {
+    "mtime": 1777132060.991573,
+    "ast_hash": "1d05f844889fd049ce8335f0390baa6e",
+    "semantic_hash": "1d05f844889fd049ce8335f0390baa6e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\infrastructure\\prisma\\prisma.service.ts": {
+    "mtime": 1776719188.4166543,
+    "ast_hash": "f3eee7e045708ad54099bf275985a1a3",
+    "semantic_hash": "f3eee7e045708ad54099bf275985a1a3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\storage\\index.ts": {
+    "mtime": 1777759217.7090137,
+    "ast_hash": "8a7d884949fd86a3df8d84ba019609a3",
+    "semantic_hash": "8a7d884949fd86a3df8d84ba019609a3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\storage\\local-storage.service.ts": {
+    "mtime": 1777759212.6205683,
+    "ast_hash": "131dd0faa04fc08697ce6456e1c6c90a",
+    "semantic_hash": "131dd0faa04fc08697ce6456e1c6c90a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\storage\\storage.service.interface.ts": {
+    "mtime": 1777759206.140898,
+    "ast_hash": "e2d44411257af3a88e133f6303e501fd",
+    "semantic_hash": "e2d44411257af3a88e133f6303e501fd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\common\\utils\\id-generator.ts": {
+    "mtime": 1777394996.8456812,
+    "ast_hash": "f0a4794f12a0ecc80b9a8f9f4a5ecb4b",
+    "semantic_hash": "f0a4794f12a0ecc80b9a8f9f4a5ecb4b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\accounts.module.ts": {
+    "mtime": 1777778948.656348,
+    "ast_hash": "3ea68ced072b6fd7d6b9766b14886fcc",
+    "semantic_hash": "3ea68ced072b6fd7d6b9766b14886fcc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\index.ts": {
+    "mtime": 1777653905.3858778,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\index.ts": {
+    "mtime": 1777653890.2051575,
+    "ast_hash": "9fe5a4b77078accdcc0d4d7f101c0533",
+    "semantic_hash": "9fe5a4b77078accdcc0d4d7f101c0533"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\archive-account\\archive-account.command.ts": {
+    "mtime": 1777653861.2437422,
+    "ast_hash": "abc8038e9f67fbc03ec3d81453e938fa",
+    "semantic_hash": "abc8038e9f67fbc03ec3d81453e938fa"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\archive-account\\archive-account.handler.ts": {
+    "mtime": 1777779378.848466,
+    "ast_hash": "03adf8483ef8c77887f20a30477bfbb4",
+    "semantic_hash": "03adf8483ef8c77887f20a30477bfbb4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\archive-account\\index.ts": {
+    "mtime": 1777653887.9016533,
+    "ast_hash": "cb524dd34256269af06c6157c6a09d95",
+    "semantic_hash": "cb524dd34256269af06c6157c6a09d95"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\create-account\\create-account.command.ts": {
+    "mtime": 1777653859.5047214,
+    "ast_hash": "cef07b46322ca9e6eaad7f9212791cd4",
+    "semantic_hash": "cef07b46322ca9e6eaad7f9212791cd4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\create-account\\create-account.handler.ts": {
+    "mtime": 1777779373.0365438,
+    "ast_hash": "088be12bac6e20aacfd15f457133dc7a",
+    "semantic_hash": "088be12bac6e20aacfd15f457133dc7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\create-account\\index.ts": {
+    "mtime": 1777653886.420513,
+    "ast_hash": "544774e55b28547603ee3e5dd0921d77",
+    "semantic_hash": "544774e55b28547603ee3e5dd0921d77"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\update-account\\index.ts": {
+    "mtime": 1777653886.805369,
+    "ast_hash": "c103b1172022caa36d264fdf1dd43707",
+    "semantic_hash": "c103b1172022caa36d264fdf1dd43707"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\update-account\\update-account.command.ts": {
+    "mtime": 1777653860.6460142,
+    "ast_hash": "7fb803f943ecd80596abb3615f06003b",
+    "semantic_hash": "7fb803f943ecd80596abb3615f06003b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\commands\\update-account\\update-account.handler.ts": {
+    "mtime": 1777779377.5138495,
+    "ast_hash": "979a805bd6234226cd4fdaa8cf6ff0f3",
+    "semantic_hash": "979a805bd6234226cd4fdaa8cf6ff0f3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\dto\\account.dto.ts": {
+    "mtime": 1777653854.775104,
+    "ast_hash": "af77e609ea6b67181ac88f798b0c922e",
+    "semantic_hash": "af77e609ea6b67181ac88f798b0c922e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\dto\\index.ts": {
+    "mtime": 1777653855.1947548,
+    "ast_hash": "62ffbeba84c459454f2cf43553117c51",
+    "semantic_hash": "62ffbeba84c459454f2cf43553117c51"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\mappers\\account.mapper.ts": {
+    "mtime": 1777653885.699576,
+    "ast_hash": "40d8c052cc605feb11c1329955c36395",
+    "semantic_hash": "40d8c052cc605feb11c1329955c36395"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\index.ts": {
+    "mtime": 1777653904.9115946,
+    "ast_hash": "ae1291eecbceacb769ab1e07a37b6de2",
+    "semantic_hash": "ae1291eecbceacb769ab1e07a37b6de2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-account\\get-account.handler.ts": {
+    "mtime": 1777653898.8719382,
+    "ast_hash": "06777b72925766bf0b8d981f76f0234a",
+    "semantic_hash": "06777b72925766bf0b8d981f76f0234a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-account\\get-account.query.ts": {
+    "mtime": 1777653893.5280323,
+    "ast_hash": "a39d119e467f024a3331c0c3656c09d0",
+    "semantic_hash": "a39d119e467f024a3331c0c3656c09d0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-account\\index.ts": {
+    "mtime": 1777653903.413635,
+    "ast_hash": "48f65f5406b9d6bd4462b3aa4d64dbf8",
+    "semantic_hash": "48f65f5406b9d6bd4462b3aa4d64dbf8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-accounts\\get-accounts.handler.ts": {
+    "mtime": 1777653901.0931036,
+    "ast_hash": "c2609c946973882d3c461b00e10e7b4b",
+    "semantic_hash": "c2609c946973882d3c461b00e10e7b4b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-accounts\\get-accounts.query.ts": {
+    "mtime": 1777653894.067739,
+    "ast_hash": "7c2d45a6593faca72f7dbe51dbb41d0b",
+    "semantic_hash": "7c2d45a6593faca72f7dbe51dbb41d0b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\application\\queries\\get-accounts\\index.ts": {
+    "mtime": 1777653904.1580775,
+    "ast_hash": "fad1cd9903ffb8b189b532e17cd65c7b",
+    "semantic_hash": "fad1cd9903ffb8b189b532e17cd65c7b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\index.ts": {
+    "mtime": 1777653850.0078795,
+    "ast_hash": "2f474c87c8f50391d78632e142e8c575",
+    "semantic_hash": "2f474c87c8f50391d78632e142e8c575"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\entities\\account.entity.ts": {
+    "mtime": 1777655039.9606633,
+    "ast_hash": "b653d3979ae5a131216c705628d7a23a",
+    "semantic_hash": "b653d3979ae5a131216c705628d7a23a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\entities\\index.ts": {
+    "mtime": 1777653702.5103927,
+    "ast_hash": "fac7ef3e6d207787c30440e5edf8222f",
+    "semantic_hash": "fac7ef3e6d207787c30440e5edf8222f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\exceptions\\account-limit-exceeded.exception.ts": {
+    "mtime": 1777776893.9395955,
+    "ast_hash": "dab9d173ae5288d36a02769b1e2f71ed",
+    "semantic_hash": "dab9d173ae5288d36a02769b1e2f71ed"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\exceptions\\account-not-found.exception.ts": {
+    "mtime": 1777653679.783526,
+    "ast_hash": "6dd3f6d1709d041605504cbbe05eb17a",
+    "semantic_hash": "6dd3f6d1709d041605504cbbe05eb17a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\exceptions\\index.ts": {
+    "mtime": 1777778756.1021209,
+    "ast_hash": "9a5a281eb682a7e63914c78331f10be1",
+    "semantic_hash": "9a5a281eb682a7e63914c78331f10be1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\repositories\\account.repository.ts": {
+    "mtime": 1777653703.7578738,
+    "ast_hash": "8ef7bb202e6e9c18df50617aa94c9a60",
+    "semantic_hash": "8ef7bb202e6e9c18df50617aa94c9a60"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\repositories\\index.ts": {
+    "mtime": 1777653849.4877012,
+    "ast_hash": "f48b262916a2e09ea681df978acddf15",
+    "semantic_hash": "f48b262916a2e09ea681df978acddf15"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\value-objects\\account-type.value-object.ts": {
+    "mtime": 1777653679.1232896,
+    "ast_hash": "77ff49d892f2e32d31ce1029c199853c",
+    "semantic_hash": "77ff49d892f2e32d31ce1029c199853c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\domain\\value-objects\\index.ts": {
+    "mtime": 1777653684.501374,
+    "ast_hash": "775de1da5b6b74f01fd16d1b5ac45bc0",
+    "semantic_hash": "775de1da5b6b74f01fd16d1b5ac45bc0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\infrastructure\\index.ts": {
+    "mtime": 1777653920.9320054,
+    "ast_hash": "883719169e660b4a32df63362d9da229",
+    "semantic_hash": "883719169e660b4a32df63362d9da229"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\infrastructure\\repositories\\account.repository.ts": {
+    "mtime": 1777655046.1499283,
+    "ast_hash": "3f2e84a212dd05e775f04620ccd8bcef",
+    "semantic_hash": "3f2e84a212dd05e775f04620ccd8bcef"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777653920.55591,
+    "ast_hash": "f48b262916a2e09ea681df978acddf15",
+    "semantic_hash": "f48b262916a2e09ea681df978acddf15"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\accounts.controller.ts": {
+    "mtime": 1777653934.8455436,
+    "ast_hash": "812c49259fcdd5de019a745ddd429cdb",
+    "semantic_hash": "812c49259fcdd5de019a745ddd429cdb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\index.ts": {
+    "mtime": 1777653935.1546185,
+    "ast_hash": "a4e477d42c77f969a63731469e95acfd",
+    "semantic_hash": "a4e477d42c77f969a63731469e95acfd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\dto\\create-account.request.dto.ts": {
+    "mtime": 1777653924.9060104,
+    "ast_hash": "b68adc1d6cfa4e0c7e656cf12cfa546a",
+    "semantic_hash": "b68adc1d6cfa4e0c7e656cf12cfa546a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\dto\\index.ts": {
+    "mtime": 1777653926.2820861,
+    "ast_hash": "d6779bbf6b6878fc437312036b1791bf",
+    "semantic_hash": "d6779bbf6b6878fc437312036b1791bf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\dto\\update-account.request.dto.ts": {
+    "mtime": 1777653926.0201902,
+    "ast_hash": "e63f9a753ebdd072867b5bd901f41b57",
+    "semantic_hash": "e63f9a753ebdd072867b5bd901f41b57"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\accounts\\interface\\filters\\account-exception.filter.ts": {
+    "mtime": 1777654929.9242764,
+    "ast_hash": "d3613b67d1c0764d2d08c83c266e1bee",
+    "semantic_hash": "d3613b67d1c0764d2d08c83c266e1bee"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\admin.module.ts": {
+    "mtime": 1777957708.1793492,
+    "ast_hash": "249c64877ff8fd1509669ea81febf3d5",
+    "semantic_hash": "249c64877ff8fd1509669ea81febf3d5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\index.ts": {
+    "mtime": 1777957692.61879,
+    "ast_hash": "cc3ec8789a7e1b01cb578385829646c9",
+    "semantic_hash": "cc3ec8789a7e1b01cb578385829646c9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\commands\\set-exchange-rate\\set-exchange-rate.command.ts": {
+    "mtime": 1777957667.2821748,
+    "ast_hash": "32964cb596c16fcd0f0ac10c24002299",
+    "semantic_hash": "32964cb596c16fcd0f0ac10c24002299"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\commands\\set-exchange-rate\\set-exchange-rate.handler.ts": {
+    "mtime": 1777957674.134378,
+    "ast_hash": "37286d2f77a7de5a42ec4ed505ea696e",
+    "semantic_hash": "37286d2f77a7de5a42ec4ed505ea696e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\commands\\update-plan\\update-plan.command.ts": {
+    "mtime": 1777779452.909413,
+    "ast_hash": "6d2d8a6380b520106e2088844781907d",
+    "semantic_hash": "6d2d8a6380b520106e2088844781907d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\commands\\update-plan\\update-plan.handler.ts": {
+    "mtime": 1777779464.4803894,
+    "ast_hash": "501209bd3162d01a1de09c47b36d3552",
+    "semantic_hash": "501209bd3162d01a1de09c47b36d3552"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\dto\\set-exchange-rate.dto.ts": {
+    "mtime": 1777957687.368786,
+    "ast_hash": "12fe5d739b5afa987f2f270a91cee454",
+    "semantic_hash": "12fe5d739b5afa987f2f270a91cee454"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\dto\\update-plan.dto.ts": {
+    "mtime": 1777779470.3257332,
+    "ast_hash": "170a775b35921e6998b36b85ff077086",
+    "semantic_hash": "170a775b35921e6998b36b85ff077086"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-exchange-rates\\list-exchange-rates.handler.ts": {
+    "mtime": 1777957681.5052803,
+    "ast_hash": "f723812b220e05547532b3137a73e8cc",
+    "semantic_hash": "f723812b220e05547532b3137a73e8cc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-exchange-rates\\list-exchange-rates.query.ts": {
+    "mtime": 1777957676.97543,
+    "ast_hash": "3cf32ecb2dc681cd6d14df2e049fa5e4",
+    "semantic_hash": "3cf32ecb2dc681cd6d14df2e049fa5e4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-plans\\list-plans.handler.ts": {
+    "mtime": 1777779462.591745,
+    "ast_hash": "b918f94777db00ff63dc02be6ea64a67",
+    "semantic_hash": "b918f94777db00ff63dc02be6ea64a67"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-plans\\list-plans.query.ts": {
+    "mtime": 1777779450.732379,
+    "ast_hash": "cd089eee10fb3de3e5c69cd247d8d2c5",
+    "semantic_hash": "cd089eee10fb3de3e5c69cd247d8d2c5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-subscriptions\\list-subscriptions.handler.ts": {
+    "mtime": 1777779460.6745424,
+    "ast_hash": "fe167a79523023d0424f054d0b2c3596",
+    "semantic_hash": "fe167a79523023d0424f054d0b2c3596"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-subscriptions\\list-subscriptions.query.ts": {
+    "mtime": 1777779449.8233633,
+    "ast_hash": "1f0ea8ad0e8d97158545ef98df340267",
+    "semantic_hash": "1f0ea8ad0e8d97158545ef98df340267"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-users\\list-users.handler.ts": {
+    "mtime": 1777779458.9352446,
+    "ast_hash": "b5fd74304376dd9d7441427186a6330a",
+    "semantic_hash": "b5fd74304376dd9d7441427186a6330a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\application\\queries\\list-users\\list-users.query.ts": {
+    "mtime": 1777779449.5836124,
+    "ast_hash": "923aa80a4188e11ecc370be1d87f2bda",
+    "semantic_hash": "923aa80a4188e11ecc370be1d87f2bda"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\admin\\interface\\admin.controller.ts": {
+    "mtime": 1777957702.515241,
+    "ast_hash": "d005f33ab983380dbee01e07e7227b43",
+    "semantic_hash": "d005f33ab983380dbee01e07e7227b43"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\audit-log.module.ts": {
+    "mtime": 1777680758.9467182,
+    "ast_hash": "9e850c985908e7ac8d6b59625e02533e",
+    "semantic_hash": "9e850c985908e7ac8d6b59625e02533e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\application\\dto\\index.ts": {
+    "mtime": 1777680682.5500724,
+    "ast_hash": "e0d7e6dc34800401266da90e3d3dcdb3",
+    "semantic_hash": "e0d7e6dc34800401266da90e3d3dcdb3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\application\\queries\\get-audit-logs\\get-audit-logs.handler.ts": {
+    "mtime": 1777680715.2994306,
+    "ast_hash": "e014064835d6786715a106bff8746019",
+    "semantic_hash": "e014064835d6786715a106bff8746019"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\application\\queries\\get-audit-logs\\get-audit-logs.query.ts": {
+    "mtime": 1777680687.170164,
+    "ast_hash": "f9183effb973cb6999f8576d0709aff8",
+    "semantic_hash": "f9183effb973cb6999f8576d0709aff8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\infrastructure\\audit-log.service.ts": {
+    "mtime": 1777680817.4731991,
+    "ast_hash": "11ae57d0b46795bbdd48019fd706564b",
+    "semantic_hash": "11ae57d0b46795bbdd48019fd706564b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\infrastructure\\event-handlers\\auth-events.handler.ts": {
+    "mtime": 1777680729.1149328,
+    "ast_hash": "82b47757bebce48e20bbf3259f213aca",
+    "semantic_hash": "82b47757bebce48e20bbf3259f213aca"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\infrastructure\\event-handlers\\transaction-events.handler.ts": {
+    "mtime": 1777680743.9003816,
+    "ast_hash": "7aad206f88b65b299c1fc601d139bdad",
+    "semantic_hash": "7aad206f88b65b299c1fc601d139bdad"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\infrastructure\\event-handlers\\workspace-events.handler.ts": {
+    "mtime": 1777711433.2485015,
+    "ast_hash": "d604469f601865d0da07261760c93210",
+    "semantic_hash": "d604469f601865d0da07261760c93210"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\audit-log\\interface\\controllers\\audit-log.controller.ts": {
+    "mtime": 1777680752.595586,
+    "ast_hash": "cfa17f42c56e8224f674c72e450f7a37",
+    "semantic_hash": "cfa17f42c56e8224f674c72e450f7a37"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\auth.module.ts": {
+    "mtime": 1777957002.455948,
+    "ast_hash": "4512b932f62ec1ddcd7e472801d6bd72",
+    "semantic_hash": "4512b932f62ec1ddcd7e472801d6bd72"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\index.ts": {
+    "mtime": 1776719337.820289,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\index.ts": {
+    "mtime": 1777956957.5042348,
+    "ast_hash": "1e5df00ede2892ecbdba32c240ac27c8",
+    "semantic_hash": "1e5df00ede2892ecbdba32c240ac27c8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-finish\\authenticate-passkey-finish.command.ts": {
+    "mtime": 1777956905.6324182,
+    "ast_hash": "5ac9552cdf109f55ed9e05627b4d934a",
+    "semantic_hash": "5ac9552cdf109f55ed9e05627b4d934a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-finish\\authenticate-passkey-finish.handler.ts": {
+    "mtime": 1777959901.801365,
+    "ast_hash": "8ea64912e62238c1747497ec522b5137",
+    "semantic_hash": "8ea64912e62238c1747497ec522b5137"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-finish\\index.ts": {
+    "mtime": 1777956920.362587,
+    "ast_hash": "84ef0147550cdfc71ec989ea342bb14d",
+    "semantic_hash": "84ef0147550cdfc71ec989ea342bb14d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-start\\authenticate-passkey-start.command.ts": {
+    "mtime": 1777956892.3067768,
+    "ast_hash": "a8d1bdfad2ae6bc1453196cd444f4bc6",
+    "semantic_hash": "a8d1bdfad2ae6bc1453196cd444f4bc6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-start\\authenticate-passkey-start.handler.ts": {
+    "mtime": 1777956899.8518543,
+    "ast_hash": "9e4a2c52820ecfc11c4fe52d967b91d1",
+    "semantic_hash": "9e4a2c52820ecfc11c4fe52d967b91d1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\authenticate-passkey-start\\index.ts": {
+    "mtime": 1777956902.4455068,
+    "ast_hash": "ed67d0621d4f8472e4fa3195fa6d3aa1",
+    "semantic_hash": "ed67d0621d4f8472e4fa3195fa6d3aa1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\disable-totp\\disable-totp.command.ts": {
+    "mtime": 1777956806.6086206,
+    "ast_hash": "42e4da2e3375c8f7e3c1027a5e118b89",
+    "semantic_hash": "42e4da2e3375c8f7e3c1027a5e118b89"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\disable-totp\\disable-totp.handler.ts": {
+    "mtime": 1777959895.9456205,
+    "ast_hash": "e1454661d1911b6684a84df214711a02",
+    "semantic_hash": "e1454661d1911b6684a84df214711a02"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\disable-totp\\index.ts": {
+    "mtime": 1777956834.2308798,
+    "ast_hash": "e9fc6e3a634f2fa1209a02c29c185084",
+    "semantic_hash": "e9fc6e3a634f2fa1209a02c29c185084"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\enable-totp\\enable-totp.command.ts": {
+    "mtime": 1777956798.444613,
+    "ast_hash": "16ac972f86c51bf61f0857d9e18d0607",
+    "semantic_hash": "16ac972f86c51bf61f0857d9e18d0607"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\enable-totp\\enable-totp.handler.ts": {
+    "mtime": 1777959894.8080213,
+    "ast_hash": "94dddd70a29e7be799099d321056e53e",
+    "semantic_hash": "94dddd70a29e7be799099d321056e53e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\enable-totp\\index.ts": {
+    "mtime": 1777956831.5976238,
+    "ast_hash": "de6af9b7d76477da3312db8cbecf8b9b",
+    "semantic_hash": "de6af9b7d76477da3312db8cbecf8b9b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\login\\login.command.ts": {
+    "mtime": 1776719156.4465773,
+    "ast_hash": "9f39efe267fe5fe14c2223f1aa5d11d1",
+    "semantic_hash": "9f39efe267fe5fe14c2223f1aa5d11d1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\login\\login.handler.ts": {
+    "mtime": 1777960407.7614155,
+    "ast_hash": "2b88ea76ee06f87653b8b617fe64b46e",
+    "semantic_hash": "2b88ea76ee06f87653b8b617fe64b46e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\logout\\index.ts": {
+    "mtime": 1777956657.6421528,
+    "ast_hash": "01d3b6470809db73630b53ac31bde279",
+    "semantic_hash": "01d3b6470809db73630b53ac31bde279"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\logout\\logout.command.ts": {
+    "mtime": 1777956609.2822423,
+    "ast_hash": "e226c2278012bb1a092e9120f92e28da",
+    "semantic_hash": "e226c2278012bb1a092e9120f92e28da"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\logout\\logout.handler.ts": {
+    "mtime": 1777956614.9860325,
+    "ast_hash": "e867d0fbd06589d232c06925aacc140d",
+    "semantic_hash": "e867d0fbd06589d232c06925aacc140d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\refresh-token\\index.ts": {
+    "mtime": 1777956653.5937283,
+    "ast_hash": "35e0bef7b42dfad364a49bc84ce1c061",
+    "semantic_hash": "35e0bef7b42dfad364a49bc84ce1c061"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register\\register.command.ts": {
+    "mtime": 1778047089.5519443,
+    "ast_hash": "626950849afbc11c3079ad63341cfe6f",
+    "semantic_hash": "626950849afbc11c3079ad63341cfe6f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register\\register.handler.ts": {
+    "mtime": 1779278380.1381807,
+    "ast_hash": "abe8b0e489944f7c0faf6d84720295ef",
+    "semantic_hash": "abe8b0e489944f7c0faf6d84720295ef"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-finish\\index.ts": {
+    "mtime": 1777956889.2311797,
+    "ast_hash": "1aff60b379637c92c684bc2d9592fdce",
+    "semantic_hash": "1aff60b379637c92c684bc2d9592fdce"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-finish\\register-passkey-finish.command.ts": {
+    "mtime": 1777956876.9894035,
+    "ast_hash": "d7e8eceb8da8a71fda6fd70d6ae52bd7",
+    "semantic_hash": "d7e8eceb8da8a71fda6fd70d6ae52bd7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-finish\\register-passkey-finish.handler.ts": {
+    "mtime": 1777959900.9769623,
+    "ast_hash": "29ff4a2821f1e1273e720b4d7ac843f8",
+    "semantic_hash": "29ff4a2821f1e1273e720b4d7ac843f8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-start\\index.ts": {
+    "mtime": 1777956873.7738948,
+    "ast_hash": "cb07a40290a86200388ee673a6e286fa",
+    "semantic_hash": "cb07a40290a86200388ee673a6e286fa"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-start\\register-passkey-start.command.ts": {
+    "mtime": 1777956863.5038688,
+    "ast_hash": "45058ed883458d6553de5aa36fa02494",
+    "semantic_hash": "45058ed883458d6553de5aa36fa02494"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\register-passkey-start\\register-passkey-start.handler.ts": {
+    "mtime": 1777956871.024227,
+    "ast_hash": "1193a0aa2f17780323ca4735bf866216",
+    "semantic_hash": "1193a0aa2f17780323ca4735bf866216"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\remove-passkey\\index.ts": {
+    "mtime": 1777956934.5149007,
+    "ast_hash": "aa49979b03b42b2f0004a6af91a4fc59",
+    "semantic_hash": "aa49979b03b42b2f0004a6af91a4fc59"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\remove-passkey\\remove-passkey.command.ts": {
+    "mtime": 1777956926.862544,
+    "ast_hash": "65f8a2fa3a9056cc18be70d50c0963c5",
+    "semantic_hash": "65f8a2fa3a9056cc18be70d50c0963c5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\remove-passkey\\remove-passkey.handler.ts": {
+    "mtime": 1777956931.8208907,
+    "ast_hash": "d6bf8ba5e5d43ff2d53c997881761d35",
+    "semantic_hash": "d6bf8ba5e5d43ff2d53c997881761d35"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\send-otp\\index.ts": {
+    "mtime": 1777956779.8208578,
+    "ast_hash": "156158b83fbab16a6cc0aa00abe05885",
+    "semantic_hash": "156158b83fbab16a6cc0aa00abe05885"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\send-otp\\send-otp.command.ts": {
+    "mtime": 1777956752.8596032,
+    "ast_hash": "1e1eee8e39d2395919a5cc50cec0aa60",
+    "semantic_hash": "1e1eee8e39d2395919a5cc50cec0aa60"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\send-otp\\send-otp.handler.ts": {
+    "mtime": 1779278391.4280179,
+    "ast_hash": "25c3b48eaf7e15b5ded3405f0fa09032",
+    "semantic_hash": "25c3b48eaf7e15b5ded3405f0fa09032"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\setup-totp\\index.ts": {
+    "mtime": 1777956824.3074148,
+    "ast_hash": "3f608af720acfac1bd2a015804fa6100",
+    "semantic_hash": "3f608af720acfac1bd2a015804fa6100"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\setup-totp\\setup-totp.command.ts": {
+    "mtime": 1777956790.1348293,
+    "ast_hash": "266a4b4ec878841e03a2e902ea35d5f5",
+    "semantic_hash": "266a4b4ec878841e03a2e902ea35d5f5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\setup-totp\\setup-totp.handler.ts": {
+    "mtime": 1777959937.4994774,
+    "ast_hash": "ba9010d42844979dafac76a941cc9088",
+    "semantic_hash": "ba9010d42844979dafac76a941cc9088"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-otp\\index.ts": {
+    "mtime": 1777956782.5651093,
+    "ast_hash": "57937afca2af0460cfa2e083f2d0eacf",
+    "semantic_hash": "57937afca2af0460cfa2e083f2d0eacf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-otp\\verify-otp.command.ts": {
+    "mtime": 1777956768.1341653,
+    "ast_hash": "cd4442dd79b1a104e79e3b04bc1b5ffd",
+    "semantic_hash": "cd4442dd79b1a104e79e3b04bc1b5ffd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-otp\\verify-otp.handler.ts": {
+    "mtime": 1777956776.9450607,
+    "ast_hash": "2281e1f135c58cb49a75569e7aa2dfcf",
+    "semantic_hash": "2281e1f135c58cb49a75569e7aa2dfcf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-totp\\index.ts": {
+    "mtime": 1777956837.2374663,
+    "ast_hash": "02d1749a95872b43d6536f11efe1a9e4",
+    "semantic_hash": "02d1749a95872b43d6536f11efe1a9e4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-totp\\verify-totp.command.ts": {
+    "mtime": 1777956813.665824,
+    "ast_hash": "4aa82127b73cce3dd6c6011604e17082",
+    "semantic_hash": "4aa82127b73cce3dd6c6011604e17082"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\commands\\verify-totp\\verify-totp.handler.ts": {
+    "mtime": 1777959897.0552614,
+    "ast_hash": "1bdd94bacf3d241c23111e61ef7b1add",
+    "semantic_hash": "1bdd94bacf3d241c23111e61ef7b1add"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\dto\\index.ts": {
+    "mtime": 1776719262.7435377,
+    "ast_hash": "10f4b9f877615382039ebcfc24f69454",
+    "semantic_hash": "10f4b9f877615382039ebcfc24f69454"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\dto\\login-response.dto.ts": {
+    "mtime": 1777960404.0394354,
+    "ast_hash": "576cf83dca3a66e83f97d133b3bd8eb8",
+    "semantic_hash": "576cf83dca3a66e83f97d133b3bd8eb8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\dto\\user.dto.ts": {
+    "mtime": 1777759197.707412,
+    "ast_hash": "f63e8963742b3edaf012fda66c300d67",
+    "semantic_hash": "f63e8963742b3edaf012fda66c300d67"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\index.ts": {
+    "mtime": 1777956951.3043475,
+    "ast_hash": "83a4cc5f91dde40bfc005ee438ebbb87",
+    "semantic_hash": "83a4cc5f91dde40bfc005ee438ebbb87"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\get-current-user\\get-current-user.handler.ts": {
+    "mtime": 1776719414.3614812,
+    "ast_hash": "f26f3449879346afe6945b7019b62ad4",
+    "semantic_hash": "f26f3449879346afe6945b7019b62ad4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\get-current-user\\get-current-user.query.ts": {
+    "mtime": 1776719161.1397486,
+    "ast_hash": "e02e4655aba379dcb7f5036585ad543b",
+    "semantic_hash": "e02e4655aba379dcb7f5036585ad543b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\list-passkeys\\index.ts": {
+    "mtime": 1777956948.4325895,
+    "ast_hash": "2f4ec4acec3cbaf58c77be6f252ce07b",
+    "semantic_hash": "2f4ec4acec3cbaf58c77be6f252ce07b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\list-passkeys\\list-passkeys.handler.ts": {
+    "mtime": 1777956946.0022266,
+    "ast_hash": "b6bcb908459dc6b80905b5f57fb92dae",
+    "semantic_hash": "b6bcb908459dc6b80905b5f57fb92dae"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\application\\queries\\list-passkeys\\list-passkeys.query.ts": {
+    "mtime": 1777956941.598419,
+    "ast_hash": "6859ee8fb300d61931c93a4371d56c13",
+    "semantic_hash": "6859ee8fb300d61931c93a4371d56c13"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\index.ts": {
+    "mtime": 1776719337.384327,
+    "ast_hash": "f5b55540187ffe43b1afac8cc1bd96d1",
+    "semantic_hash": "f5b55540187ffe43b1afac8cc1bd96d1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\entities\\index.ts": {
+    "mtime": 1776719262.091516,
+    "ast_hash": "9929afd9ce2e5cd6b36435d10686e59b",
+    "semantic_hash": "9929afd9ce2e5cd6b36435d10686e59b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\entities\\user.entity.ts": {
+    "mtime": 1778047116.6120546,
+    "ast_hash": "07763b64ac57d2537c70fc38846a5b82",
+    "semantic_hash": "07763b64ac57d2537c70fc38846a5b82"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\events\\index.ts": {
+    "mtime": 1776719147.8558502,
+    "ast_hash": "2968817a308070abff84f7d2bf9d9c2f",
+    "semantic_hash": "2968817a308070abff84f7d2bf9d9c2f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\events\\user-logged-in.event.ts": {
+    "mtime": 1776719147.8252847,
+    "ast_hash": "145fb23452b8a25ee7ca1d1381db5567",
+    "semantic_hash": "145fb23452b8a25ee7ca1d1381db5567"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\events\\user-registered.event.ts": {
+    "mtime": 1776719147.7987826,
+    "ast_hash": "cc4fc02e57f31117c6b48a4a571974d1",
+    "semantic_hash": "cc4fc02e57f31117c6b48a4a571974d1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\exceptions\\index.ts": {
+    "mtime": 1776719147.638789,
+    "ast_hash": "da3dd5cefcc56822ae21ebc5f281bb70",
+    "semantic_hash": "da3dd5cefcc56822ae21ebc5f281bb70"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\exceptions\\user-already-exists.exception.ts": {
+    "mtime": 1776719145.492828,
+    "ast_hash": "064179917fded40248be8ceb274b18ca",
+    "semantic_hash": "064179917fded40248be8ceb274b18ca"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\exceptions\\user-not-found.exception.ts": {
+    "mtime": 1776719147.6147907,
+    "ast_hash": "2d0de97867dcdadb5339f068db420514",
+    "semantic_hash": "2d0de97867dcdadb5339f068db420514"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\repositories\\index.ts": {
+    "mtime": 1777956850.4974864,
+    "ast_hash": "417e04b35f5d5160856b7cc1d67ac430",
+    "semantic_hash": "417e04b35f5d5160856b7cc1d67ac430"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\repositories\\passkey.repository.ts": {
+    "mtime": 1777956847.716342,
+    "ast_hash": "2757839f0b65c299b780551cb60079c2",
+    "semantic_hash": "2757839f0b65c299b780551cb60079c2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\repositories\\user.repository.ts": {
+    "mtime": 1778247122.2064054,
+    "ast_hash": "a64a870a55ee50975c20bac3a1ae9879",
+    "semantic_hash": "a64a870a55ee50975c20bac3a1ae9879"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\value-objects\\email.value-object.ts": {
+    "mtime": 1776719147.6757393,
+    "ast_hash": "63c7529dc842318bf8d09570a861d9b8",
+    "semantic_hash": "63c7529dc842318bf8d09570a861d9b8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\domain\\value-objects\\index.ts": {
+    "mtime": 1776719147.724517,
+    "ast_hash": "b1e81247c9c8c69655a53f7e97911627",
+    "semantic_hash": "b1e81247c9c8c69655a53f7e97911627"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\infrastructure\\event-handlers\\user-registered.handler.ts": {
+    "mtime": 1779347904.4520283,
+    "ast_hash": "d3b6d5bf23e605edc679f977da416ea5",
+    "semantic_hash": "d3b6d5bf23e605edc679f977da416ea5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\infrastructure\\repositories\\passkey.repository.ts": {
+    "mtime": 1777959938.4765415,
+    "ast_hash": "6e0e962cc816d7b068918b4d35be69c2",
+    "semantic_hash": "6e0e962cc816d7b068918b4d35be69c2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\infrastructure\\repositories\\user.repository.ts": {
+    "mtime": 1778247128.3613033,
+    "ast_hash": "2c564235a624a9a3cc0ac58529ed1ef8",
+    "semantic_hash": "2c564235a624a9a3cc0ac58529ed1ef8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\infrastructure\\services\\email.service.ts": {
+    "mtime": 1779279314.9461432,
+    "ast_hash": "dbfcd9ad36a969c0985567cec097e072",
+    "semantic_hash": "dbfcd9ad36a969c0985567cec097e072"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\infrastructure\\strategies\\jwt.strategy.ts": {
+    "mtime": 1777638169.7231538,
+    "ast_hash": "402be256570936271bb0bd8110ccfb06",
+    "semantic_hash": "402be256570936271bb0bd8110ccfb06"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\auth.controller.ts": {
+    "mtime": 1778050215.750869,
+    "ast_hash": "da5916f85a7b5030e62119b0f55487ad",
+    "semantic_hash": "da5916f85a7b5030e62119b0f55487ad"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\index.ts": {
+    "mtime": 1776719338.412622,
+    "ast_hash": "b2a41dc7ad28f760b47a963939c6ca55",
+    "semantic_hash": "b2a41dc7ad28f760b47a963939c6ca55"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\decorators\\current-user.decorator.ts": {
+    "mtime": 1777396182.1496634,
+    "ast_hash": "9f28648088f240b2fdbc3d2a6d886016",
+    "semantic_hash": "9f28648088f240b2fdbc3d2a6d886016"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\decorators\\index.ts": {
+    "mtime": 1777396209.121549,
+    "ast_hash": "4622a93cf09684fe4f11df9dbdd3df12",
+    "semantic_hash": "4622a93cf09684fe4f11df9dbdd3df12"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\index.ts": {
+    "mtime": 1777956981.5383792,
+    "ast_hash": "7185488603c067b1c2dc85c889b53585",
+    "semantic_hash": "7185488603c067b1c2dc85c889b53585"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\login.request.dto.ts": {
+    "mtime": 1777467504.4084733,
+    "ast_hash": "63c8375bf19885b4c4f9cd409de0320e",
+    "semantic_hash": "63c8375bf19885b4c4f9cd409de0320e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\logout.request.dto.ts": {
+    "mtime": 1777956966.6564589,
+    "ast_hash": "4b87d7136cc979af6b77dc675ce3ad0d",
+    "semantic_hash": "4b87d7136cc979af6b77dc675ce3ad0d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\otp.request.dto.ts": {
+    "mtime": 1777956970.7493045,
+    "ast_hash": "519130445723f15eb9ba72d137a3d349",
+    "semantic_hash": "519130445723f15eb9ba72d137a3d349"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\passkey.request.dto.ts": {
+    "mtime": 1777956978.4061027,
+    "ast_hash": "4f39d15491d0bae043d3ba7cba647e13",
+    "semantic_hash": "4f39d15491d0bae043d3ba7cba647e13"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\register.request.dto.ts": {
+    "mtime": 1778047130.1522026,
+    "ast_hash": "e3ae9ed84dabb7a9668f526186a8411b",
+    "semantic_hash": "e3ae9ed84dabb7a9668f526186a8411b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\dto\\totp.request.dto.ts": {
+    "mtime": 1777956974.228612,
+    "ast_hash": "f731a8c1b35f22ba9c46bd2fce579ecc",
+    "semantic_hash": "f731a8c1b35f22ba9c46bd2fce579ecc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\filters\\auth-exception.filter.ts": {
+    "mtime": 1776729444.9066267,
+    "ast_hash": "0baaa481b3f4ce6abf1deff85d37729b",
+    "semantic_hash": "0baaa481b3f4ce6abf1deff85d37729b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\guards\\admin.guard.ts": {
+    "mtime": 1777396194.9644756,
+    "ast_hash": "ebe01308e193b38059d8a2b8b4cc0913",
+    "semantic_hash": "ebe01308e193b38059d8a2b8b4cc0913"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\guards\\index.ts": {
+    "mtime": 1777396202.2974567,
+    "ast_hash": "b42029cdc90ef32f7ec16aa9b9f225ef",
+    "semantic_hash": "b42029cdc90ef32f7ec16aa9b9f225ef"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\guards\\jwt-auth.guard.ts": {
+    "mtime": 1776719171.6175637,
+    "ast_hash": "184c5bd056e5657c27ecdd69e1e40701",
+    "semantic_hash": "184c5bd056e5657c27ecdd69e1e40701"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\presenters\\index.ts": {
+    "mtime": 1776719263.3124225,
+    "ast_hash": "c6d2daf31027d56396c0c084064497c4",
+    "semantic_hash": "c6d2daf31027d56396c0c084064497c4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\auth\\interface\\presenters\\user.presenter.ts": {
+    "mtime": 1777759201.8990643,
+    "ast_hash": "514124340931e6db1b1d6b84056216f1",
+    "semantic_hash": "514124340931e6db1b1d6b84056216f1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\categories.module.ts": {
+    "mtime": 1777654955.384468,
+    "ast_hash": "115455aa3c19097e44d0912ea3953676",
+    "semantic_hash": "115455aa3c19097e44d0912ea3953676"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\index.ts": {
+    "mtime": 1777654393.96855,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\index.ts": {
+    "mtime": 1777654381.8773818,
+    "ast_hash": "c0ecd2a30e157cc9439fbd62a7f93d5d",
+    "semantic_hash": "c0ecd2a30e157cc9439fbd62a7f93d5d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\archive-category\\archive-category.command.ts": {
+    "mtime": 1777654377.0227985,
+    "ast_hash": "b2d6b37f94002c1aed5f74d6e5ff3527",
+    "semantic_hash": "b2d6b37f94002c1aed5f74d6e5ff3527"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\archive-category\\archive-category.handler.ts": {
+    "mtime": 1777779406.8023028,
+    "ast_hash": "fc091f9d65001458fe71119f8db52b66",
+    "semantic_hash": "fc091f9d65001458fe71119f8db52b66"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\archive-category\\index.ts": {
+    "mtime": 1777654380.859835,
+    "ast_hash": "ed9565fd086a6f182182dad9dc5ead8d",
+    "semantic_hash": "ed9565fd086a6f182182dad9dc5ead8d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category\\create-category.command.ts": {
+    "mtime": 1777654366.0646186,
+    "ast_hash": "997024d913044cedae85761c7fd17421",
+    "semantic_hash": "997024d913044cedae85761c7fd17421"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category\\create-category.handler.ts": {
+    "mtime": 1777779401.4629505,
+    "ast_hash": "a44c4a98c0f4f45e5d5483c06ea2df48",
+    "semantic_hash": "a44c4a98c0f4f45e5d5483c06ea2df48"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category\\index.ts": {
+    "mtime": 1777654369.564377,
+    "ast_hash": "0d2fa3fd0f924d4db0b9a2ab39e49f9a",
+    "semantic_hash": "0d2fa3fd0f924d4db0b9a2ab39e49f9a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category-group\\create-category-group.command.ts": {
+    "mtime": 1777654353.6001017,
+    "ast_hash": "694c55182ae080f5aa1a5dfe105788e2",
+    "semantic_hash": "694c55182ae080f5aa1a5dfe105788e2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category-group\\create-category-group.handler.ts": {
+    "mtime": 1777779398.8755682,
+    "ast_hash": "e1f628e1ff83aaeac147c40b3d5cf80b",
+    "semantic_hash": "e1f628e1ff83aaeac147c40b3d5cf80b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\create-category-group\\index.ts": {
+    "mtime": 1777654359.1212883,
+    "ast_hash": "2a1b5ec2a0aa39aac49da67a041ff8ba",
+    "semantic_hash": "2a1b5ec2a0aa39aac49da67a041ff8ba"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category\\index.ts": {
+    "mtime": 1777654374.2550416,
+    "ast_hash": "88bef3cd961960f6a31b74bf2cc2fdad",
+    "semantic_hash": "88bef3cd961960f6a31b74bf2cc2fdad"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category\\update-category.command.ts": {
+    "mtime": 1777654370.747777,
+    "ast_hash": "de7b5cb060c02dcd5c6346efd34446b2",
+    "semantic_hash": "de7b5cb060c02dcd5c6346efd34446b2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category\\update-category.handler.ts": {
+    "mtime": 1777779405.346713,
+    "ast_hash": "c4456613cc950ef05315e00f24708503",
+    "semantic_hash": "c4456613cc950ef05315e00f24708503"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category-group\\index.ts": {
+    "mtime": 1777654362.8924773,
+    "ast_hash": "f2bfb48b7020b1e221ca31d8bda8a8d7",
+    "semantic_hash": "f2bfb48b7020b1e221ca31d8bda8a8d7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category-group\\update-category-group.command.ts": {
+    "mtime": 1777654359.204214,
+    "ast_hash": "294216efd0f0206307a503827ff13088",
+    "semantic_hash": "294216efd0f0206307a503827ff13088"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\commands\\update-category-group\\update-category-group.handler.ts": {
+    "mtime": 1777779400.3972101,
+    "ast_hash": "f6dc615234a5fa3a17fef04687c7d2ca",
+    "semantic_hash": "f6dc615234a5fa3a17fef04687c7d2ca"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\dto\\category-group.dto.ts": {
+    "mtime": 1777654347.1824875,
+    "ast_hash": "91f8a8138056f3ac0692c79c46e8c1ea",
+    "semantic_hash": "91f8a8138056f3ac0692c79c46e8c1ea"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\dto\\category.dto.ts": {
+    "mtime": 1777654345.6266217,
+    "ast_hash": "8aaf4e5b1f81ef22b03039c2384c3783",
+    "semantic_hash": "8aaf4e5b1f81ef22b03039c2384c3783"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\dto\\index.ts": {
+    "mtime": 1777654347.554304,
+    "ast_hash": "f40f025d82288b050839935deaac649b",
+    "semantic_hash": "f40f025d82288b050839935deaac649b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\mappers\\category.mapper.ts": {
+    "mtime": 1777654350.489045,
+    "ast_hash": "8f68dc36f0d751f5e10c767270f131cb",
+    "semantic_hash": "8f68dc36f0d751f5e10c767270f131cb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\queries\\index.ts": {
+    "mtime": 1777654393.4719436,
+    "ast_hash": "6182a2b42e0b9cb6650cc5de20919297",
+    "semantic_hash": "6182a2b42e0b9cb6650cc5de20919297"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\queries\\get-category-groups\\get-category-groups.handler.ts": {
+    "mtime": 1777654392.4035103,
+    "ast_hash": "6b31c75d3f9c9aa8965c81d7a03265a6",
+    "semantic_hash": "6b31c75d3f9c9aa8965c81d7a03265a6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\queries\\get-category-groups\\get-category-groups.query.ts": {
+    "mtime": 1777654385.4089496,
+    "ast_hash": "ad9f52e90323fc5d0ca2b79c1f5192d7",
+    "semantic_hash": "ad9f52e90323fc5d0ca2b79c1f5192d7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\application\\queries\\get-category-groups\\index.ts": {
+    "mtime": 1777654393.0594065,
+    "ast_hash": "070223bc6c4a1c2319c13a5dade5a7eb",
+    "semantic_hash": "070223bc6c4a1c2319c13a5dade5a7eb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\index.ts": {
+    "mtime": 1777654341.7257202,
+    "ast_hash": "2f474c87c8f50391d78632e142e8c575",
+    "semantic_hash": "2f474c87c8f50391d78632e142e8c575"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\entities\\category-group.entity.ts": {
+    "mtime": 1777654325.1109178,
+    "ast_hash": "4d0c32942db189e5c810b743e9a7170f",
+    "semantic_hash": "4d0c32942db189e5c810b743e9a7170f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\entities\\category.entity.ts": {
+    "mtime": 1777654330.9659233,
+    "ast_hash": "c8d7ccdb9bef9b8a7a12ec1b6dc1f7b4",
+    "semantic_hash": "c8d7ccdb9bef9b8a7a12ec1b6dc1f7b4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\entities\\index.ts": {
+    "mtime": 1777654333.2917032,
+    "ast_hash": "56c3ed7c720fc91c60c057bbeae772be",
+    "semantic_hash": "56c3ed7c720fc91c60c057bbeae772be"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\exceptions\\category-group-not-found.exception.ts": {
+    "mtime": 1777654336.8865564,
+    "ast_hash": "23d9003963169c90500af2ef81e8bb3f",
+    "semantic_hash": "23d9003963169c90500af2ef81e8bb3f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\exceptions\\category-not-found.exception.ts": {
+    "mtime": 1777654336.123312,
+    "ast_hash": "b6cdf4fd2e03f35eb6facb87a6c84940",
+    "semantic_hash": "b6cdf4fd2e03f35eb6facb87a6c84940"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\exceptions\\index.ts": {
+    "mtime": 1777654338.4296312,
+    "ast_hash": "bfc75fb0428a4bbd432e29012f6552a9",
+    "semantic_hash": "bfc75fb0428a4bbd432e29012f6552a9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\exceptions\\system-category.exception.ts": {
+    "mtime": 1777654338.0186236,
+    "ast_hash": "0ad217bbc9360b46d31a57f7db817437",
+    "semantic_hash": "0ad217bbc9360b46d31a57f7db817437"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\repositories\\category.repository.ts": {
+    "mtime": 1777654340.756783,
+    "ast_hash": "8e362502f232e6db7853ca68034563dd",
+    "semantic_hash": "8e362502f232e6db7853ca68034563dd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\repositories\\index.ts": {
+    "mtime": 1777654341.1755507,
+    "ast_hash": "2843cbe62dc6afa5c5161c44a885cdda",
+    "semantic_hash": "2843cbe62dc6afa5c5161c44a885cdda"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\value-objects\\category-type.value-object.ts": {
+    "mtime": 1777654319.7099752,
+    "ast_hash": "6d6c8c9f255438b5871e7616241917d8",
+    "semantic_hash": "6d6c8c9f255438b5871e7616241917d8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\domain\\value-objects\\index.ts": {
+    "mtime": 1777654320.4283273,
+    "ast_hash": "82be93c0883df17f4427bb28a58e3d11",
+    "semantic_hash": "82be93c0883df17f4427bb28a58e3d11"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\infrastructure\\index.ts": {
+    "mtime": 1777654407.0404346,
+    "ast_hash": "883719169e660b4a32df63362d9da229",
+    "semantic_hash": "883719169e660b4a32df63362d9da229"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\infrastructure\\repositories\\category.repository.ts": {
+    "mtime": 1777654406.2549088,
+    "ast_hash": "519030e067962e98f20fe31049f401eb",
+    "semantic_hash": "519030e067962e98f20fe31049f401eb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777654406.787946,
+    "ast_hash": "2843cbe62dc6afa5c5161c44a885cdda",
+    "semantic_hash": "2843cbe62dc6afa5c5161c44a885cdda"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\categories.controller.ts": {
+    "mtime": 1777654423.9727387,
+    "ast_hash": "f9958bbf1a656b05db623b536fc96012",
+    "semantic_hash": "f9958bbf1a656b05db623b536fc96012"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\index.ts": {
+    "mtime": 1777654424.168803,
+    "ast_hash": "8c9f76c01182b579ba81b64ac8940be1",
+    "semantic_hash": "8c9f76c01182b579ba81b64ac8940be1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\dto\\create-category-group.request.dto.ts": {
+    "mtime": 1777654411.9274592,
+    "ast_hash": "966a224b44898de588798bdaca3a8eb9",
+    "semantic_hash": "966a224b44898de588798bdaca3a8eb9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\dto\\create-category.request.dto.ts": {
+    "mtime": 1777654412.1192493,
+    "ast_hash": "31959a59f52e094e5fda459480d026a7",
+    "semantic_hash": "31959a59f52e094e5fda459480d026a7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\dto\\index.ts": {
+    "mtime": 1777654413.2943177,
+    "ast_hash": "8257d76b41dd6e688966ba121330d44e",
+    "semantic_hash": "8257d76b41dd6e688966ba121330d44e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\dto\\update-category-group.request.dto.ts": {
+    "mtime": 1777654412.055848,
+    "ast_hash": "cfc952b8eabad1573524e64f47c40283",
+    "semantic_hash": "cfc952b8eabad1573524e64f47c40283"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\dto\\update-category.request.dto.ts": {
+    "mtime": 1777654412.6607442,
+    "ast_hash": "9a29d88907b292b95ac97f70cf577d76",
+    "semantic_hash": "9a29d88907b292b95ac97f70cf577d76"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\categories\\interface\\filters\\category-exception.filter.ts": {
+    "mtime": 1777654961.170795,
+    "ast_hash": "0504eb5a13ca865e27db0e5554b6043a",
+    "semantic_hash": "0504eb5a13ca865e27db0e5554b6043a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\contacts.module.ts": {
+    "mtime": 1777655283.136238,
+    "ast_hash": "f1a35c5843ec3ef3de58d198e0d61b2a",
+    "semantic_hash": "f1a35c5843ec3ef3de58d198e0d61b2a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\index.ts": {
+    "mtime": 1777655255.592131,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\index.ts": {
+    "mtime": 1777655244.1873465,
+    "ast_hash": "6edff1edca39b403ff0a37c72f031f4e",
+    "semantic_hash": "6edff1edca39b403ff0a37c72f031f4e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\archive-contact\\archive-contact.command.ts": {
+    "mtime": 1777655241.288136,
+    "ast_hash": "ea750483a01717753d69632766ca0ef1",
+    "semantic_hash": "ea750483a01717753d69632766ca0ef1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\archive-contact\\archive-contact.handler.ts": {
+    "mtime": 1777779418.3181374,
+    "ast_hash": "49d6a72f992337cb30ec7ff594129ba3",
+    "semantic_hash": "49d6a72f992337cb30ec7ff594129ba3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\archive-contact\\index.ts": {
+    "mtime": 1777655243.7912512,
+    "ast_hash": "82767805ae28d0a505e78eb73bb7f7dc",
+    "semantic_hash": "82767805ae28d0a505e78eb73bb7f7dc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\create-contact\\create-contact.command.ts": {
+    "mtime": 1777655230.3891985,
+    "ast_hash": "f98754436b35fed4b4185f9304247ff9",
+    "semantic_hash": "f98754436b35fed4b4185f9304247ff9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\create-contact\\create-contact.handler.ts": {
+    "mtime": 1777779415.556565,
+    "ast_hash": "e49fcb225012db1b122b5a5c960d8213",
+    "semantic_hash": "e49fcb225012db1b122b5a5c960d8213"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\create-contact\\index.ts": {
+    "mtime": 1777655234.682875,
+    "ast_hash": "ea104136e0327ccd40a5e4cfc98197ad",
+    "semantic_hash": "ea104136e0327ccd40a5e4cfc98197ad"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\update-contact\\index.ts": {
+    "mtime": 1777655241.1469314,
+    "ast_hash": "0f54235e7cc0eafc4250c392923489a2",
+    "semantic_hash": "0f54235e7cc0eafc4250c392923489a2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\update-contact\\update-contact.command.ts": {
+    "mtime": 1777655235.6791642,
+    "ast_hash": "ac2b1b633c091f57f00dce83a570d113",
+    "semantic_hash": "ac2b1b633c091f57f00dce83a570d113"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\commands\\update-contact\\update-contact.handler.ts": {
+    "mtime": 1777779417.1784217,
+    "ast_hash": "678b1983341b9c9899d52c9afbcc5070",
+    "semantic_hash": "678b1983341b9c9899d52c9afbcc5070"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\dto\\contact.dto.ts": {
+    "mtime": 1777655225.1249595,
+    "ast_hash": "918018cc2f70a47b4cf3280fa51b9dc5",
+    "semantic_hash": "918018cc2f70a47b4cf3280fa51b9dc5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\dto\\index.ts": {
+    "mtime": 1777655225.555982,
+    "ast_hash": "03540707a1374ce1054168f4e5bcf8fe",
+    "semantic_hash": "03540707a1374ce1054168f4e5bcf8fe"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\mappers\\contact.mapper.ts": {
+    "mtime": 1777655227.1773684,
+    "ast_hash": "f80047022103f1306339d442117eb620",
+    "semantic_hash": "f80047022103f1306339d442117eb620"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\index.ts": {
+    "mtime": 1777655255.0224693,
+    "ast_hash": "2f2785dbe7983b34dd8ebab1ee08d10b",
+    "semantic_hash": "2f2785dbe7983b34dd8ebab1ee08d10b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contact\\get-contact.handler.ts": {
+    "mtime": 1777655253.8158634,
+    "ast_hash": "5d8dc1fc63a11ca7c429971430c4bde1",
+    "semantic_hash": "5d8dc1fc63a11ca7c429971430c4bde1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contact\\get-contact.query.ts": {
+    "mtime": 1777655251.2147944,
+    "ast_hash": "55de4ac08e21f3b390cb87596b80d55c",
+    "semantic_hash": "55de4ac08e21f3b390cb87596b80d55c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contact\\index.ts": {
+    "mtime": 1777655254.5240397,
+    "ast_hash": "490c98a6eed87c49e3e59aa12386ba0f",
+    "semantic_hash": "490c98a6eed87c49e3e59aa12386ba0f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contacts\\get-contacts.handler.ts": {
+    "mtime": 1777655249.6197007,
+    "ast_hash": "3ae7cc0cb242845210191e0cd33fb386",
+    "semantic_hash": "3ae7cc0cb242845210191e0cd33fb386"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contacts\\get-contacts.query.ts": {
+    "mtime": 1777655247.4950182,
+    "ast_hash": "b29645e9dc5cd9047dfc0584e26d93e8",
+    "semantic_hash": "b29645e9dc5cd9047dfc0584e26d93e8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\application\\queries\\get-contacts\\index.ts": {
+    "mtime": 1777655250.4337687,
+    "ast_hash": "c8aa041fbedd07f7812a3d575706c5bc",
+    "semantic_hash": "c8aa041fbedd07f7812a3d575706c5bc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\index.ts": {
+    "mtime": 1777655221.777504,
+    "ast_hash": "9ef6a6b9c29176b5f1aaed29345a7e7d",
+    "semantic_hash": "9ef6a6b9c29176b5f1aaed29345a7e7d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\entities\\contact.entity.ts": {
+    "mtime": 1777655217.3548772,
+    "ast_hash": "58a9b71851312e10fa20b5503b420adf",
+    "semantic_hash": "58a9b71851312e10fa20b5503b420adf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\entities\\index.ts": {
+    "mtime": 1777655218.5394652,
+    "ast_hash": "ba23cd6466603300847e82dfb3e45e9e",
+    "semantic_hash": "ba23cd6466603300847e82dfb3e45e9e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\exceptions\\contact-not-found.exception.ts": {
+    "mtime": 1777655220.7364664,
+    "ast_hash": "d4b82a9112eb6f78ab1d14bf5915d293",
+    "semantic_hash": "d4b82a9112eb6f78ab1d14bf5915d293"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\exceptions\\index.ts": {
+    "mtime": 1777655220.8115864,
+    "ast_hash": "b1b7798dd3e4828288ded66892ae5c6e",
+    "semantic_hash": "b1b7798dd3e4828288ded66892ae5c6e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\repositories\\contact.repository.ts": {
+    "mtime": 1777655221.2502165,
+    "ast_hash": "44f9589ecafd9fdd3737d826cd32a621",
+    "semantic_hash": "44f9589ecafd9fdd3737d826cd32a621"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\domain\\repositories\\index.ts": {
+    "mtime": 1777655221.5021293,
+    "ast_hash": "500a65da1d067d38c6386df6c02e1ba8",
+    "semantic_hash": "500a65da1d067d38c6386df6c02e1ba8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\infrastructure\\index.ts": {
+    "mtime": 1777655265.273168,
+    "ast_hash": "883719169e660b4a32df63362d9da229",
+    "semantic_hash": "883719169e660b4a32df63362d9da229"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\infrastructure\\repositories\\contact.repository.ts": {
+    "mtime": 1777655264.3243892,
+    "ast_hash": "6aff5e3b69d4595904899fb74a7299fb",
+    "semantic_hash": "6aff5e3b69d4595904899fb74a7299fb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777655264.6251514,
+    "ast_hash": "500a65da1d067d38c6386df6c02e1ba8",
+    "semantic_hash": "500a65da1d067d38c6386df6c02e1ba8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\contacts.controller.ts": {
+    "mtime": 1777655276.8833253,
+    "ast_hash": "05af1047a3eb1273ef681f3a757506df",
+    "semantic_hash": "05af1047a3eb1273ef681f3a757506df"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\index.ts": {
+    "mtime": 1777655278.1722367,
+    "ast_hash": "547689ff4517467749ca4616e8da36ac",
+    "semantic_hash": "547689ff4517467749ca4616e8da36ac"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\dto\\create-contact.request.dto.ts": {
+    "mtime": 1777655268.4682715,
+    "ast_hash": "599e10445ac9e2a92c79f28b4857b7b0",
+    "semantic_hash": "599e10445ac9e2a92c79f28b4857b7b0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\dto\\index.ts": {
+    "mtime": 1777655270.050938,
+    "ast_hash": "4c860511a38e56f7375a5d8b1959584c",
+    "semantic_hash": "4c860511a38e56f7375a5d8b1959584c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\dto\\update-contact.request.dto.ts": {
+    "mtime": 1777655269.2088451,
+    "ast_hash": "f2807f6c370d589484bbdf91f2ee9c16",
+    "semantic_hash": "f2807f6c370d589484bbdf91f2ee9c16"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\contacts\\interface\\filters\\contact-exception.filter.ts": {
+    "mtime": 1777655277.7610922,
+    "ast_hash": "320375804759d999a044385e33d858e0",
+    "semantic_hash": "320375804759d999a044385e33d858e0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\export\\export.module.ts": {
+    "mtime": 1777759915.4598262,
+    "ast_hash": "a99f30bdaf60c0686547870c09bfaa4a",
+    "semantic_hash": "a99f30bdaf60c0686547870c09bfaa4a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\export\\application\\queries\\export-transactions\\export-transactions.handler.ts": {
+    "mtime": 1777759901.5265267,
+    "ast_hash": "207ad4713995f81f70c9d8319099471b",
+    "semantic_hash": "207ad4713995f81f70c9d8319099471b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\export\\application\\queries\\export-transactions\\export-transactions.query.ts": {
+    "mtime": 1777759890.9001603,
+    "ast_hash": "1ba090535196dc421d696b522edd613d",
+    "semantic_hash": "1ba090535196dc421d696b522edd613d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\export\\interface\\export.controller.ts": {
+    "mtime": 1777759984.931621,
+    "ast_hash": "1e68ee49aefe1525155726ddba9fa46b",
+    "semantic_hash": "1e68ee49aefe1525155726ddba9fa46b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\milestones.module.ts": {
+    "mtime": 1777957424.1641212,
+    "ast_hash": "c362f6741637c3d42b53ac106b13875c",
+    "semantic_hash": "c362f6741637c3d42b53ac106b13875c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\index.ts": {
+    "mtime": 1777957371.1214676,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\index.ts": {
+    "mtime": 1777957337.7982483,
+    "ast_hash": "317a92541d35c4b536a413e63d75d07d",
+    "semantic_hash": "317a92541d35c4b536a413e63d75d07d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\create-milestone\\create-milestone.command.ts": {
+    "mtime": 1777957308.3391676,
+    "ast_hash": "42211b79b7053dce99c6cff3bd2f7d2d",
+    "semantic_hash": "42211b79b7053dce99c6cff3bd2f7d2d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\create-milestone\\create-milestone.handler.ts": {
+    "mtime": 1777957316.2388468,
+    "ast_hash": "10763ee24199c55a32d8c671d2a3a2b8",
+    "semantic_hash": "10763ee24199c55a32d8c671d2a3a2b8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\delete-milestone\\delete-milestone.command.ts": {
+    "mtime": 1777957328.7823868,
+    "ast_hash": "6a0144d01d467b921df52eeb028af27c",
+    "semantic_hash": "6a0144d01d467b921df52eeb028af27c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\delete-milestone\\delete-milestone.handler.ts": {
+    "mtime": 1777957334.576208,
+    "ast_hash": "4d963c2ba3f1cd312a725eab9dd6a52e",
+    "semantic_hash": "4d963c2ba3f1cd312a725eab9dd6a52e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\update-milestone\\update-milestone.command.ts": {
+    "mtime": 1777957319.9675114,
+    "ast_hash": "195aa0ba8e084c944ffb5aa435a34e4a",
+    "semantic_hash": "195aa0ba8e084c944ffb5aa435a34e4a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\commands\\update-milestone\\update-milestone.handler.ts": {
+    "mtime": 1777957325.8138385,
+    "ast_hash": "604a1e19171e3ab7b53d8ca76a84a0ce",
+    "semantic_hash": "604a1e19171e3ab7b53d8ca76a84a0ce"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\dto\\index.ts": {
+    "mtime": 1777957300.0496745,
+    "ast_hash": "9ef1b7e811d627030b7e826925126c73",
+    "semantic_hash": "9ef1b7e811d627030b7e826925126c73"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\dto\\milestone.dto.ts": {
+    "mtime": 1777957296.7471087,
+    "ast_hash": "7f65292f2fccc087b8d58c5949427c22",
+    "semantic_hash": "7f65292f2fccc087b8d58c5949427c22"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\mappers\\milestone.mapper.ts": {
+    "mtime": 1777957304.4934487,
+    "ast_hash": "72f08e235b58da23fde676dfd38d02b5",
+    "semantic_hash": "72f08e235b58da23fde676dfd38d02b5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\queries\\index.ts": {
+    "mtime": 1777957368.164956,
+    "ast_hash": "690b7cfc8694946d33f518bb41c56fb1",
+    "semantic_hash": "690b7cfc8694946d33f518bb41c56fb1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\queries\\get-milestones\\get-milestones.handler.ts": {
+    "mtime": 1777957346.047331,
+    "ast_hash": "a2ef82bfd26e1fb731f8df8870e12538",
+    "semantic_hash": "a2ef82bfd26e1fb731f8df8870e12538"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\queries\\get-milestones\\get-milestones.query.ts": {
+    "mtime": 1777957341.129328,
+    "ast_hash": "471dfd6ec6bd8372e266ae059f64e284",
+    "semantic_hash": "471dfd6ec6bd8372e266ae059f64e284"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\queries\\get-safe-to-spend\\get-safe-to-spend.handler.ts": {
+    "mtime": 1777957364.5673738,
+    "ast_hash": "c2cc93d51ba07a415debbbdb17f86089",
+    "semantic_hash": "c2cc93d51ba07a415debbbdb17f86089"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\application\\queries\\get-safe-to-spend\\get-safe-to-spend.query.ts": {
+    "mtime": 1777957352.404832,
+    "ast_hash": "6d1756b4649dcdcbf6f7fbe5008bd173",
+    "semantic_hash": "6d1756b4649dcdcbf6f7fbe5008bd173"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\index.ts": {
+    "mtime": 1777957291.7811456,
+    "ast_hash": "9ef6a6b9c29176b5f1aaed29345a7e7d",
+    "semantic_hash": "9ef6a6b9c29176b5f1aaed29345a7e7d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\entities\\index.ts": {
+    "mtime": 1777957269.5438876,
+    "ast_hash": "17b234f1e6f90bc4c27bb745e087fc4c",
+    "semantic_hash": "17b234f1e6f90bc4c27bb745e087fc4c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\entities\\milestone.entity.ts": {
+    "mtime": 1777957266.5821204,
+    "ast_hash": "334998273a57ddcc9b83cbfb7474b7a5",
+    "semantic_hash": "334998273a57ddcc9b83cbfb7474b7a5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\exceptions\\index.ts": {
+    "mtime": 1777957277.67925,
+    "ast_hash": "5b130587a43bba07b5b04d8fc0be5939",
+    "semantic_hash": "5b130587a43bba07b5b04d8fc0be5939"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\exceptions\\milestone-not-found.exception.ts": {
+    "mtime": 1777957274.217339,
+    "ast_hash": "9e96fc8f9b3fc3e5753d47aca707d1d5",
+    "semantic_hash": "9e96fc8f9b3fc3e5753d47aca707d1d5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\repositories\\index.ts": {
+    "mtime": 1777957288.5168915,
+    "ast_hash": "589d8dc8988830990b783d574793277d",
+    "semantic_hash": "589d8dc8988830990b783d574793277d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\domain\\repositories\\milestone.repository.ts": {
+    "mtime": 1777957282.0936568,
+    "ast_hash": "d5ec51159351936273fd871a5d7edea7",
+    "semantic_hash": "d5ec51159351936273fd871a5d7edea7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\infrastructure\\index.ts": {
+    "mtime": 1777957393.726203,
+    "ast_hash": "583735d4ccf2774c9155453a890628d2",
+    "semantic_hash": "583735d4ccf2774c9155453a890628d2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\infrastructure\\repositories\\milestone.repository.ts": {
+    "mtime": 1777957381.4741373,
+    "ast_hash": "d0555f3e4116e02356f3a9f6481d8175",
+    "semantic_hash": "d0555f3e4116e02356f3a9f6481d8175"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\interface\\index.ts": {
+    "mtime": 1777957418.6863608,
+    "ast_hash": "4edefe0cb20caea09d6cb0eb6bf07c8d",
+    "semantic_hash": "4edefe0cb20caea09d6cb0eb6bf07c8d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\interface\\milestones.controller.ts": {
+    "mtime": 1777957415.8442192,
+    "ast_hash": "5f18de26db7c08a9bbf6f6de4414538e",
+    "semantic_hash": "5f18de26db7c08a9bbf6f6de4414538e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\interface\\dto\\create-milestone.request.dto.ts": {
+    "mtime": 1777957397.6295302,
+    "ast_hash": "af19c6186b29bac5177f8cbd815d9d5a",
+    "semantic_hash": "af19c6186b29bac5177f8cbd815d9d5a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\interface\\dto\\index.ts": {
+    "mtime": 1777957405.1231396,
+    "ast_hash": "4061f51a6d801bc31c7b32a558d20573",
+    "semantic_hash": "4061f51a6d801bc31c7b32a558d20573"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\milestones\\interface\\dto\\update-milestone.request.dto.ts": {
+    "mtime": 1777957401.441174,
+    "ast_hash": "db3731c01f20b34df3248aba810c64e3",
+    "semantic_hash": "db3731c01f20b34df3248aba810c64e3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\payments.module.ts": {
+    "mtime": 1777638551.7289596,
+    "ast_hash": "ac45aa25e1ffcee86a85723ee2c25e01",
+    "semantic_hash": "ac45aa25e1ffcee86a85723ee2c25e01"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\index.ts": {
+    "mtime": 1777638514.5697606,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\index.ts": {
+    "mtime": 1777638508.6420815,
+    "ast_hash": "497fbe073bb7cee51173ccccd7da79f4",
+    "semantic_hash": "497fbe073bb7cee51173ccccd7da79f4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-manual-payment\\confirm-manual-payment.command.ts": {
+    "mtime": 1777396267.4815204,
+    "ast_hash": "ac2c6cada2840ada2b72d8d3f34de725",
+    "semantic_hash": "ac2c6cada2840ada2b72d8d3f34de725"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-manual-payment\\confirm-manual-payment.handler.ts": {
+    "mtime": 1777636271.5664744,
+    "ast_hash": "a5e4350096b8925d3e11590917339416",
+    "semantic_hash": "a5e4350096b8925d3e11590917339416"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-manual-payment\\index.ts": {
+    "mtime": 1777396275.2790987,
+    "ast_hash": "b6c76dcf533d611cac6dca0d50fa3ab1",
+    "semantic_hash": "b6c76dcf533d611cac6dca0d50fa3ab1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-payment\\confirm-payment.command.ts": {
+    "mtime": 1777638182.966823,
+    "ast_hash": "28b2e635cb5ec083d426291596ebfecd",
+    "semantic_hash": "28b2e635cb5ec083d426291596ebfecd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-payment\\confirm-payment.handler.ts": {
+    "mtime": 1777636258.7033956,
+    "ast_hash": "e47d97eeb8c598da1c532868c0d4547f",
+    "semantic_hash": "e47d97eeb8c598da1c532868c0d4547f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\confirm-payment\\index.ts": {
+    "mtime": 1777067791.6534405,
+    "ast_hash": "a648a743cadd18063af8f19dfba28cb1",
+    "semantic_hash": "a648a743cadd18063af8f19dfba28cb1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\initialize-payment\\index.ts": {
+    "mtime": 1777067779.396093,
+    "ast_hash": "0a43b16c31c0f1d331dc1b1bd8d9c076",
+    "semantic_hash": "0a43b16c31c0f1d331dc1b1bd8d9c076"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\initialize-payment\\initialize-payment.command.ts": {
+    "mtime": 1777638334.2870004,
+    "ast_hash": "2ec69ead0a48d1e1fa3d5ef1666d2eb8",
+    "semantic_hash": "2ec69ead0a48d1e1fa3d5ef1666d2eb8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\initialize-payment\\initialize-payment.handler.ts": {
+    "mtime": 1777686026.7268424,
+    "ast_hash": "95a9ae1ff9c876f2103fbdc3b03833c3",
+    "semantic_hash": "95a9ae1ff9c876f2103fbdc3b03833c3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\save-payment-method\\index.ts": {
+    "mtime": 1777638498.8617523,
+    "ast_hash": "c8f95dbbb002679f70ed7da2c6978905",
+    "semantic_hash": "c8f95dbbb002679f70ed7da2c6978905"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\save-payment-method\\save-payment-method.command.ts": {
+    "mtime": 1777638477.7467961,
+    "ast_hash": "b4b084dfe7f23db59b8a846c59696270",
+    "semantic_hash": "b4b084dfe7f23db59b8a846c59696270"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\commands\\save-payment-method\\save-payment-method.handler.ts": {
+    "mtime": 1777638492.6470459,
+    "ast_hash": "f9e0fce464098a5cd3266a6c7969c379",
+    "semantic_hash": "f9e0fce464098a5cd3266a6c7969c379"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\dto\\confirm-manual-payment-response.dto.ts": {
+    "mtime": 1777636192.9448366,
+    "ast_hash": "60a0ffefe136e8da1fbb46a2896b02d8",
+    "semantic_hash": "60a0ffefe136e8da1fbb46a2896b02d8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\dto\\index.ts": {
+    "mtime": 1777638509.9341774,
+    "ast_hash": "0b428a89022964f42bfcdcf5ae326627",
+    "semantic_hash": "0b428a89022964f42bfcdcf5ae326627"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\dto\\initialize-payment-response.dto.ts": {
+    "mtime": 1777638290.1971004,
+    "ast_hash": "ca0b93b9e65c335dc8958e5cddc3bd88",
+    "semantic_hash": "ca0b93b9e65c335dc8958e5cddc3bd88"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\dto\\payment-method.dto.ts": {
+    "mtime": 1777638483.2130954,
+    "ast_hash": "f33c465b699a92809eae54110161b152",
+    "semantic_hash": "f33c465b699a92809eae54110161b152"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\dto\\payment-transaction.dto.ts": {
+    "mtime": 1777459000.9482002,
+    "ast_hash": "bb06d829a3875877c801b2e69951204c",
+    "semantic_hash": "bb06d829a3875877c801b2e69951204c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\queries\\index.ts": {
+    "mtime": 1777638503.3519,
+    "ast_hash": "0b874ca62efbabd35deff8a14978e27a",
+    "semantic_hash": "0b874ca62efbabd35deff8a14978e27a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\queries\\get-payment-methods\\get-payment-methods.handler.ts": {
+    "mtime": 1777638495.1637652,
+    "ast_hash": "3866689ce455765a9a2f71095a5d1c71",
+    "semantic_hash": "3866689ce455765a9a2f71095a5d1c71"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\queries\\get-payment-methods\\get-payment-methods.query.ts": {
+    "mtime": 1777638478.2108395,
+    "ast_hash": "3ffe08c7da3f3184567e4221571bc4db",
+    "semantic_hash": "3ffe08c7da3f3184567e4221571bc4db"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\application\\queries\\get-payment-methods\\index.ts": {
+    "mtime": 1777638499.8956158,
+    "ast_hash": "cba13334b78e80c66a9738a75e372e5c",
+    "semantic_hash": "cba13334b78e80c66a9738a75e372e5c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\index.ts": {
+    "mtime": 1777603915.707938,
+    "ast_hash": "f1906fe00bcc3d7159b3ef8616dbeafd",
+    "semantic_hash": "f1906fe00bcc3d7159b3ef8616dbeafd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\entities\\index.ts": {
+    "mtime": 1777469308.4739153,
+    "ast_hash": "de6c5f9ff23c695122121cad86b38a5f",
+    "semantic_hash": "de6c5f9ff23c695122121cad86b38a5f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\entities\\payment-method.entity.ts": {
+    "mtime": 1777603897.4254487,
+    "ast_hash": "272ed38f10fa57d4a8b2b2e1cb848b55",
+    "semantic_hash": "272ed38f10fa57d4a8b2b2e1cb848b55"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\entities\\payment-transaction.entity.ts": {
+    "mtime": 1777639512.6386476,
+    "ast_hash": "e40b9c6254fbce51521c15e8e358b69a",
+    "semantic_hash": "e40b9c6254fbce51521c15e8e358b69a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\entities\\__tests__\\payment-method.entity.spec.ts": {
+    "mtime": 1777686111.3250904,
+    "ast_hash": "efe8009c3a3c6bf7a1ff96428b3e97e5",
+    "semantic_hash": "efe8009c3a3c6bf7a1ff96428b3e97e5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\entities\\__tests__\\payment-transaction.entity.spec.ts": {
+    "mtime": 1777686096.414224,
+    "ast_hash": "893055df47b4ef82bf6d17d17bcb3aa5",
+    "semantic_hash": "893055df47b4ef82bf6d17d17bcb3aa5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\events\\index.ts": {
+    "mtime": 1777067737.3643951,
+    "ast_hash": "0b454b2a1d1f6aba47ac473da5086f95",
+    "semantic_hash": "0b454b2a1d1f6aba47ac473da5086f95"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\events\\payment-completed.event.ts": {
+    "mtime": 1777396212.317712,
+    "ast_hash": "79329a592792e2474553fd5aedb01cf3",
+    "semantic_hash": "79329a592792e2474553fd5aedb01cf3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\events\\payment-failed.event.ts": {
+    "mtime": 1777067734.5551796,
+    "ast_hash": "cca40902e53359c47892a8b48b5fc059",
+    "semantic_hash": "cca40902e53359c47892a8b48b5fc059"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\exceptions\\index.ts": {
+    "mtime": 1777469328.1559157,
+    "ast_hash": "ce11e641217006306482d78bb0260e15",
+    "semantic_hash": "ce11e641217006306482d78bb0260e15"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\exceptions\\invalid-payment-provider.exception.ts": {
+    "mtime": 1777067740.239964,
+    "ast_hash": "ed6c589de7a9801d3136397f4f092e79",
+    "semantic_hash": "ed6c589de7a9801d3136397f4f092e79"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\exceptions\\payment-method-not-found.exception.ts": {
+    "mtime": 1777067743.5712404,
+    "ast_hash": "db6352fd6ba67151c000d8fe01ae8d0d",
+    "semantic_hash": "db6352fd6ba67151c000d8fe01ae8d0d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\exceptions\\payment-transaction-not-found.exception.ts": {
+    "mtime": 1777469324.4243596,
+    "ast_hash": "57a7bc3c7e3f734baf5e54a8247bf6a3",
+    "semantic_hash": "57a7bc3c7e3f734baf5e54a8247bf6a3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\repositories\\index.ts": {
+    "mtime": 1777067762.6144085,
+    "ast_hash": "9b80afdf0b728ab78b6e540e132d36ed",
+    "semantic_hash": "9b80afdf0b728ab78b6e540e132d36ed"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\repositories\\payment-method.repository.ts": {
+    "mtime": 1777469351.2393332,
+    "ast_hash": "f0b3774777460de1d92a07604f13fa24",
+    "semantic_hash": "f0b3774777460de1d92a07604f13fa24"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\repositories\\payment-transaction.repository.ts": {
+    "mtime": 1777469358.7759244,
+    "ast_hash": "c7168bf6487e427e0ade7568c5c839b8",
+    "semantic_hash": "c7168bf6487e427e0ade7568c5c839b8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\value-objects\\index.ts": {
+    "mtime": 1777469342.2304847,
+    "ast_hash": "205c29411ba3dc971b50013b081d42bf",
+    "semantic_hash": "205c29411ba3dc971b50013b081d42bf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\value-objects\\payment-provider.value-object.ts": {
+    "mtime": 1777469320.403052,
+    "ast_hash": "803d2f37b192a527491265688fe87f96",
+    "semantic_hash": "803d2f37b192a527491265688fe87f96"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\domain\\value-objects\\payment-status.value-object.ts": {
+    "mtime": 1777469313.8371446,
+    "ast_hash": "85da9f92e4dcf5e6f0ace3c6a60ae45b",
+    "semantic_hash": "85da9f92e4dcf5e6f0ace3c6a60ae45b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\index.ts": {
+    "mtime": 1777636336.340825,
+    "ast_hash": "97de8f4e816cdfb07d9f68d41037e693",
+    "semantic_hash": "97de8f4e816cdfb07d9f68d41037e693"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\culqi\\culqi.service.ts": {
+    "mtime": 1777396481.4916246,
+    "ast_hash": "b5e6ab1c8aa941627341bf3fdb76cbd1",
+    "semantic_hash": "b5e6ab1c8aa941627341bf3fdb76cbd1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\culqi\\index.ts": {
+    "mtime": 1777067861.5987623,
+    "ast_hash": "7cdfbca845a81d3e203fb6007c852fca",
+    "semantic_hash": "7cdfbca845a81d3e203fb6007c852fca"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\culqi\\types.ts": {
+    "mtime": 1777067850.1631641,
+    "ast_hash": "2f632acaf399f487b72842d48e7776bc",
+    "semantic_hash": "2f632acaf399f487b72842d48e7776bc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\event-handlers\\index.ts": {
+    "mtime": 1777636322.5890522,
+    "ast_hash": "5f3b410ffdef8aa5596f8352c86ec71d",
+    "semantic_hash": "5f3b410ffdef8aa5596f8352c86ec71d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\event-handlers\\payment-completed.handler.ts": {
+    "mtime": 1777636320.892788,
+    "ast_hash": "314651bc27ef4b51fae0a6350c7a59a4",
+    "semantic_hash": "314651bc27ef4b51fae0a6350c7a59a4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\event-handlers\\payment-failed.handler.ts": {
+    "mtime": 1777636321.6797917,
+    "ast_hash": "9fc663802ec240917e7cb9ae469dfaa5",
+    "semantic_hash": "9fc663802ec240917e7cb9ae469dfaa5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777067807.1781383,
+    "ast_hash": "9b80afdf0b728ab78b6e540e132d36ed",
+    "semantic_hash": "9b80afdf0b728ab78b6e540e132d36ed"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\repositories\\payment-method.repository.ts": {
+    "mtime": 1777557102.5906596,
+    "ast_hash": "7d1b7fe32161404142a9c63e4cfd21cb",
+    "semantic_hash": "7d1b7fe32161404142a9c63e4cfd21cb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\infrastructure\\repositories\\payment-transaction.repository.ts": {
+    "mtime": 1777636283.2152207,
+    "ast_hash": "2b7489513f094ee5d193abc700bbcae3",
+    "semantic_hash": "2b7489513f094ee5d193abc700bbcae3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\interface\\index.ts": {
+    "mtime": 1777067888.695373,
+    "ast_hash": "7a6cac804673fc8cfa4fcdf3a204d467",
+    "semantic_hash": "7a6cac804673fc8cfa4fcdf3a204d467"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\interface\\payments.controller.ts": {
+    "mtime": 1777638544.6143649,
+    "ast_hash": "105b726c2dab5b87fa2c2b8eca576cc9",
+    "semantic_hash": "105b726c2dab5b87fa2c2b8eca576cc9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\interface\\dto\\index.ts": {
+    "mtime": 1777638531.3588567,
+    "ast_hash": "81db1643fed1ecc9e37e3f464c400ce9",
+    "semantic_hash": "81db1643fed1ecc9e37e3f464c400ce9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\interface\\dto\\initialize-payment.request.dto.ts": {
+    "mtime": 1777067824.0838132,
+    "ast_hash": "d04ccc556fecc9d7ed32f7dfaa3a6bb8",
+    "semantic_hash": "d04ccc556fecc9d7ed32f7dfaa3a6bb8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\payments\\interface\\dto\\save-payment-method.request.dto.ts": {
+    "mtime": 1777638522.8060083,
+    "ast_hash": "e175f8aac188b0b2bb4c03a1820b2c38",
+    "semantic_hash": "e175f8aac188b0b2bb4c03a1820b2c38"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\profile.module.ts": {
+    "mtime": 1777759801.6363666,
+    "ast_hash": "0ab945ea2531b1903d597bde3e893259",
+    "semantic_hash": "0ab945ea2531b1903d597bde3e893259"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\delete-avatar\\delete-avatar.command.ts": {
+    "mtime": 1777759255.0308275,
+    "ast_hash": "7da956bfe0b7e96ef25e0245977cc4a9",
+    "semantic_hash": "7da956bfe0b7e96ef25e0245977cc4a9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\delete-avatar\\delete-avatar.handler.ts": {
+    "mtime": 1777759260.229867,
+    "ast_hash": "fafe7450dff179895ef7a6fe47824dda",
+    "semantic_hash": "fafe7450dff179895ef7a6fe47824dda"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\update-profile\\update-profile.command.ts": {
+    "mtime": 1777759236.9099607,
+    "ast_hash": "286c4113ba5d0744f57b007a1f1cae65",
+    "semantic_hash": "286c4113ba5d0744f57b007a1f1cae65"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\update-profile\\update-profile.handler.ts": {
+    "mtime": 1777759243.2068758,
+    "ast_hash": "b9e588dbe844c3b04c17b27944ad160f",
+    "semantic_hash": "b9e588dbe844c3b04c17b27944ad160f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\upload-avatar\\upload-avatar.command.ts": {
+    "mtime": 1777759246.6402938,
+    "ast_hash": "4c61e975d901d59a36e0f0b874eabebc",
+    "semantic_hash": "4c61e975d901d59a36e0f0b874eabebc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\commands\\upload-avatar\\upload-avatar.handler.ts": {
+    "mtime": 1777759252.2502096,
+    "ast_hash": "ecbb1f5bac4078e32acafede17ac2598",
+    "semantic_hash": "ecbb1f5bac4078e32acafede17ac2598"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\queries\\get-profile\\get-profile.handler.ts": {
+    "mtime": 1777759232.5367439,
+    "ast_hash": "f714812be56f1d20698832178ac3fdb0",
+    "semantic_hash": "f714812be56f1d20698832178ac3fdb0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\application\\queries\\get-profile\\get-profile.query.ts": {
+    "mtime": 1777759226.8113039,
+    "ast_hash": "6aeb205c1d066277fbffd5cec4d0a7e3",
+    "semantic_hash": "6aeb205c1d066277fbffd5cec4d0a7e3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\interface\\profile.controller.ts": {
+    "mtime": 1777759792.4539144,
+    "ast_hash": "275c368578d91cff11592a892b0749e1",
+    "semantic_hash": "275c368578d91cff11592a892b0749e1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\profile\\interface\\dto\\update-profile.request.dto.ts": {
+    "mtime": 1777759266.6676452,
+    "ast_hash": "ddd0db488635d2d54549fe7161ac89ec",
+    "semantic_hash": "ddd0db488635d2d54549fe7161ac89ec"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\recurring-transactions.module.ts": {
+    "mtime": 1777779320.587992,
+    "ast_hash": "b3033eea11f869d9c1bdc83bb5f4bdd7",
+    "semantic_hash": "b3033eea11f869d9c1bdc83bb5f4bdd7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\create-recurring\\create-recurring.command.ts": {
+    "mtime": 1777673395.7851925,
+    "ast_hash": "2e586e5cd7a6facc31ce9b8b13894e2e",
+    "semantic_hash": "2e586e5cd7a6facc31ce9b8b13894e2e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\create-recurring\\create-recurring.handler.ts": {
+    "mtime": 1777779436.736826,
+    "ast_hash": "4432941f02d5555d9f616c92408df2cd",
+    "semantic_hash": "4432941f02d5555d9f616c92408df2cd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\delete-recurring\\delete-recurring.command.ts": {
+    "mtime": 1777673417.6651773,
+    "ast_hash": "9d3b9fc40225956337ebf7c47ef8e49a",
+    "semantic_hash": "9d3b9fc40225956337ebf7c47ef8e49a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\delete-recurring\\delete-recurring.handler.ts": {
+    "mtime": 1777779444.4856672,
+    "ast_hash": "688670d0bd444e2fed4799b5b8b353f2",
+    "semantic_hash": "688670d0bd444e2fed4799b5b8b353f2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\update-recurring\\update-recurring.command.ts": {
+    "mtime": 1777673408.0555177,
+    "ast_hash": "dfc7734790e7c7a68d52d96b65953568",
+    "semantic_hash": "dfc7734790e7c7a68d52d96b65953568"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\commands\\update-recurring\\update-recurring.handler.ts": {
+    "mtime": 1777779442.7692742,
+    "ast_hash": "a29da852387ae9ed2d8d96d225926734",
+    "semantic_hash": "a29da852387ae9ed2d8d96d225926734"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\dto\\index.ts": {
+    "mtime": 1777673386.8759127,
+    "ast_hash": "929fcd78c77943f2153749b313c9ae14",
+    "semantic_hash": "929fcd78c77943f2153749b313c9ae14"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\dto\\recurring-transaction.dto.ts": {
+    "mtime": 1777673383.4897377,
+    "ast_hash": "c08dc29418908379d8a41564a0e454fb",
+    "semantic_hash": "c08dc29418908379d8a41564a0e454fb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\mappers\\recurring-transaction.mapper.ts": {
+    "mtime": 1777673391.7733274,
+    "ast_hash": "b3380561e24db3f55b5cda49b45699b1",
+    "semantic_hash": "b3380561e24db3f55b5cda49b45699b1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\queries\\get-recurring\\get-recurring.handler.ts": {
+    "mtime": 1777673501.8022404,
+    "ast_hash": "290feef3da75ceec94ad6b0b67a8d293",
+    "semantic_hash": "290feef3da75ceec94ad6b0b67a8d293"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\queries\\get-recurring\\get-recurring.query.ts": {
+    "mtime": 1777673495.7813206,
+    "ast_hash": "0da745f4c61609adb7885091876faa57",
+    "semantic_hash": "0da745f4c61609adb7885091876faa57"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\queries\\list-recurring\\list-recurring.handler.ts": {
+    "mtime": 1777673492.5430467,
+    "ast_hash": "8397b33c4487f8405287efd0ffa50ec1",
+    "semantic_hash": "8397b33c4487f8405287efd0ffa50ec1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\application\\queries\\list-recurring\\list-recurring.query.ts": {
+    "mtime": 1777673425.7808285,
+    "ast_hash": "630c0234e36d71e84fd4bd726513f6aa",
+    "semantic_hash": "630c0234e36d71e84fd4bd726513f6aa"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\domain\\index.ts": {
+    "mtime": 1777778758.1066506,
+    "ast_hash": "b9374cd5aecc3bfab87f38c3a3254b90",
+    "semantic_hash": "b9374cd5aecc3bfab87f38c3a3254b90"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\domain\\entities\\recurring-transaction.entity.ts": {
+    "mtime": 1777673367.3740096,
+    "ast_hash": "c04524a0bcc7494e9e376af15507a59c",
+    "semantic_hash": "c04524a0bcc7494e9e376af15507a59c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\domain\\exceptions\\recurring-not-allowed.exception.ts": {
+    "mtime": 1777778548.1394403,
+    "ast_hash": "cc9ad9a3096d2f1d0732791ce5351cb7",
+    "semantic_hash": "cc9ad9a3096d2f1d0732791ce5351cb7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\domain\\exceptions\\recurring-not-found.exception.ts": {
+    "mtime": 1777673371.1644828,
+    "ast_hash": "a2e6863efaf6bba94932895e234c222a",
+    "semantic_hash": "a2e6863efaf6bba94932895e234c222a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\domain\\repositories\\recurring-transaction.repository.ts": {
+    "mtime": 1777673375.0324554,
+    "ast_hash": "26e75ab0deb59a16146559a843c88f54",
+    "semantic_hash": "26e75ab0deb59a16146559a843c88f54"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\infrastructure\\repositories\\recurring-transaction.repository.ts": {
+    "mtime": 1777673513.8111482,
+    "ast_hash": "20e6870fbbfad94b39142c27f483bf9b",
+    "semantic_hash": "20e6870fbbfad94b39142c27f483bf9b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\infrastructure\\scheduler\\recurring.scheduler.ts": {
+    "mtime": 1777673638.9339395,
+    "ast_hash": "17de49fcd8fb8226e52ba26b9af93e79",
+    "semantic_hash": "17de49fcd8fb8226e52ba26b9af93e79"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\interface\\controllers\\recurring-transactions.controller.ts": {
+    "mtime": 1777675551.1128845,
+    "ast_hash": "19a105d213d2e4a4320a83d50174fd1f",
+    "semantic_hash": "19a105d213d2e4a4320a83d50174fd1f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\interface\\dto\\create-recurring.request.dto.ts": {
+    "mtime": 1777673647.8416514,
+    "ast_hash": "736c4b870603e05871429abae81a1926",
+    "semantic_hash": "736c4b870603e05871429abae81a1926"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\interface\\dto\\update-recurring.request.dto.ts": {
+    "mtime": 1777673651.2129445,
+    "ast_hash": "a2975aad31b53a62a32eb3f0b1f49545",
+    "semantic_hash": "a2975aad31b53a62a32eb3f0b1f49545"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\recurring-transactions\\interface\\filters\\recurring-exception.filter.ts": {
+    "mtime": 1777673643.8482223,
+    "ast_hash": "5db637992af4de217ad78e0d32c8abf5",
+    "semantic_hash": "5db637992af4de217ad78e0d32c8abf5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\reports.module.ts": {
+    "mtime": 1777957664.2133975,
+    "ast_hash": "47e9478e3df620378c7a47c68cced080",
+    "semantic_hash": "47e9478e3df620378c7a47c68cced080"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\dto\\reports.dto.ts": {
+    "mtime": 1777957633.1134691,
+    "ast_hash": "b795067c448c73ce2797535e9bc66f56",
+    "semantic_hash": "b795067c448c73ce2797535e9bc66f56"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-balance-trend\\get-balance-trend.handler.ts": {
+    "mtime": 1777759990.3744838,
+    "ast_hash": "7bde78829d5482c7d390e1a49363335d",
+    "semantic_hash": "7bde78829d5482c7d390e1a49363335d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-balance-trend\\get-balance-trend.query.ts": {
+    "mtime": 1777759865.563334,
+    "ast_hash": "16ae04684b1272bc4bcedaf5bd643468",
+    "semantic_hash": "16ae04684b1272bc4bcedaf5bd643468"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-by-category\\get-by-category.handler.ts": {
+    "mtime": 1777759861.660744,
+    "ast_hash": "cdb748a88f2ae47e649453b5dfeee8c8",
+    "semantic_hash": "cdb748a88f2ae47e649453b5dfeee8c8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-by-category\\get-by-category.query.ts": {
+    "mtime": 1777759850.0964928,
+    "ast_hash": "54a9f4c7adcfa38cd32fc2a4b00affa4",
+    "semantic_hash": "54a9f4c7adcfa38cd32fc2a4b00affa4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-net-worth\\get-net-worth.handler.ts": {
+    "mtime": 1777957648.92972,
+    "ast_hash": "05ab080ce366f0f4d9e65aa867254081",
+    "semantic_hash": "05ab080ce366f0f4d9e65aa867254081"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-net-worth\\get-net-worth.query.ts": {
+    "mtime": 1777957637.6029253,
+    "ast_hash": "8d47d4ce5b4c3fd964e781e22c31adb1",
+    "semantic_hash": "8d47d4ce5b4c3fd964e781e22c31adb1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-summary\\get-summary.handler.ts": {
+    "mtime": 1777759846.2402103,
+    "ast_hash": "4bf0643e8228ece1b5cd834b2a18688d",
+    "semantic_hash": "4bf0643e8228ece1b5cd834b2a18688d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\application\\queries\\get-summary\\get-summary.query.ts": {
+    "mtime": 1777759836.154227,
+    "ast_hash": "62aed488e38acd950fc8a907dd8aa3df",
+    "semantic_hash": "62aed488e38acd950fc8a907dd8aa3df"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\reports\\interface\\reports.controller.ts": {
+    "mtime": 1777957657.6287358,
+    "ast_hash": "cded9da1bd0d455f1b54e3ea4b56edbb",
+    "semantic_hash": "cded9da1bd0d455f1b54e3ea4b56edbb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\subscriptions.module.ts": {
+    "mtime": 1777636315.5506203,
+    "ast_hash": "294bae26f73499720298be7493b0b2fb",
+    "semantic_hash": "294bae26f73499720298be7493b0b2fb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\index.ts": {
+    "mtime": 1777067677.6387265,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\index.ts": {
+    "mtime": 1777396251.7249312,
+    "ast_hash": "b8964eff7be2088d73469da22512010a",
+    "semantic_hash": "b8964eff7be2088d73469da22512010a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\admin-override\\admin-override-subscription.command.ts": {
+    "mtime": 1777396254.524457,
+    "ast_hash": "deba1f712e23f5b43562e0546fd7a9e0",
+    "semantic_hash": "deba1f712e23f5b43562e0546fd7a9e0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\admin-override\\admin-override-subscription.handler.ts": {
+    "mtime": 1777639715.3949695,
+    "ast_hash": "179c20487c3b61e5fb60946d715d0adc",
+    "semantic_hash": "179c20487c3b61e5fb60946d715d0adc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\admin-override\\index.ts": {
+    "mtime": 1777396264.100738,
+    "ast_hash": "a3230a85e08b7e866084f54902a6d5a5",
+    "semantic_hash": "a3230a85e08b7e866084f54902a6d5a5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\request-upgrade\\index.ts": {
+    "mtime": 1777396242.91574,
+    "ast_hash": "25c7a0ec95158c2c8930204a381e413d",
+    "semantic_hash": "25c7a0ec95158c2c8930204a381e413d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\request-upgrade\\request-upgrade.command.ts": {
+    "mtime": 1777396234.108873,
+    "ast_hash": "f41e5ac237a44eac3c53c3beed4a99e3",
+    "semantic_hash": "f41e5ac237a44eac3c53c3beed4a99e3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\request-upgrade\\request-upgrade.handler.ts": {
+    "mtime": 1777639700.4174228,
+    "ast_hash": "ec6683e1475bbbb410399932c31989bf",
+    "semantic_hash": "ec6683e1475bbbb410399932c31989bf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\upgrade-subscription\\index.ts": {
+    "mtime": 1777067638.6370256,
+    "ast_hash": "7235ff7fe8a4f13f9f5a33e1910ea5fd",
+    "semantic_hash": "7235ff7fe8a4f13f9f5a33e1910ea5fd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\upgrade-subscription\\upgrade-subscription.command.ts": {
+    "mtime": 1777067630.8141348,
+    "ast_hash": "971e24712eb88bebd7611922dc2e2c14",
+    "semantic_hash": "971e24712eb88bebd7611922dc2e2c14"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\commands\\upgrade-subscription\\upgrade-subscription.handler.ts": {
+    "mtime": 1777556980.9159439,
+    "ast_hash": "8b8f9793b74c11b7fdbb1301d6a7a52a",
+    "semantic_hash": "8b8f9793b74c11b7fdbb1301d6a7a52a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\dto\\admin-override-response.dto.ts": {
+    "mtime": 1777639682.3779478,
+    "ast_hash": "bb7d6f04c8faeb7aa5b321495ec33aa9",
+    "semantic_hash": "bb7d6f04c8faeb7aa5b321495ec33aa9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\dto\\index.ts": {
+    "mtime": 1777639686.8104455,
+    "ast_hash": "283ea0b0ae8ce8cca9f9e04e0a0ef2c5",
+    "semantic_hash": "283ea0b0ae8ce8cca9f9e04e0a0ef2c5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\dto\\plan-config.dto.ts": {
+    "mtime": 1777067672.4139726,
+    "ast_hash": "8350eb3ab14f944c744b2682c2afb12f",
+    "semantic_hash": "8350eb3ab14f944c744b2682c2afb12f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\dto\\request-upgrade-response.dto.ts": {
+    "mtime": 1777636191.3714104,
+    "ast_hash": "05a98a4dd1e59c7335844dbee0078c38",
+    "semantic_hash": "05a98a4dd1e59c7335844dbee0078c38"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\dto\\subscription.dto.ts": {
+    "mtime": 1777604024.6595645,
+    "ast_hash": "bd13a9b40b514a8b3011e9144c6175ee",
+    "semantic_hash": "bd13a9b40b514a8b3011e9144c6175ee"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\index.ts": {
+    "mtime": 1777067664.0412614,
+    "ast_hash": "9a8858ef7b887b4edf50aac802e6c1c9",
+    "semantic_hash": "9a8858ef7b887b4edf50aac802e6c1c9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\get-subscription\\get-subscription.handler.ts": {
+    "mtime": 1777469297.5887983,
+    "ast_hash": "e9b1299585da02f021d5556eb7bf8091",
+    "semantic_hash": "e9b1299585da02f021d5556eb7bf8091"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\get-subscription\\get-subscription.query.ts": {
+    "mtime": 1777067645.7584224,
+    "ast_hash": "a34d0d8805fe4da8e855104ef6016fd0",
+    "semantic_hash": "a34d0d8805fe4da8e855104ef6016fd0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\get-subscription\\index.ts": {
+    "mtime": 1777067651.444479,
+    "ast_hash": "b148749d20c8753a727cc205e93b4f7d",
+    "semantic_hash": "b148749d20c8753a727cc205e93b4f7d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\list-plans\\index.ts": {
+    "mtime": 1777067661.4595222,
+    "ast_hash": "7f21fe47a812493736290531275516cb",
+    "semantic_hash": "7f21fe47a812493736290531275516cb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\list-plans\\list-plans.handler.ts": {
+    "mtime": 1777557020.7588818,
+    "ast_hash": "6119d938bd0f251fa68c9620c94c1fb2",
+    "semantic_hash": "6119d938bd0f251fa68c9620c94c1fb2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\application\\queries\\list-plans\\list-plans.query.ts": {
+    "mtime": 1777067654.5580556,
+    "ast_hash": "382b5b5ad81ca0995f0b92ca9c3b0de2",
+    "semantic_hash": "382b5b5ad81ca0995f0b92ca9c3b0de2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\index.ts": {
+    "mtime": 1777469243.1150355,
+    "ast_hash": "3e15ae56059706d501a714057b81a8ed",
+    "semantic_hash": "3e15ae56059706d501a714057b81a8ed"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\entities\\index.ts": {
+    "mtime": 1777469225.5038595,
+    "ast_hash": "818dbaa04fd065c91a367e270cdb8058",
+    "semantic_hash": "818dbaa04fd065c91a367e270cdb8058"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\entities\\subscription.entity.ts": {
+    "mtime": 1777639421.6205623,
+    "ast_hash": "c6e2a9b4a88e1ab6b85191f511896c0c",
+    "semantic_hash": "c6e2a9b4a88e1ab6b85191f511896c0c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\entities\\__tests__\\subscription.entity.spec.ts": {
+    "mtime": 1777686068.7320483,
+    "ast_hash": "fd0c9039cda5efe5fb9f4ad70eb1da22",
+    "semantic_hash": "fd0c9039cda5efe5fb9f4ad70eb1da22"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\events\\index.ts": {
+    "mtime": 1777067616.818114,
+    "ast_hash": "7797a3b0b63892007eb18b72148192e7",
+    "semantic_hash": "7797a3b0b63892007eb18b72148192e7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\events\\subscription-created.event.ts": {
+    "mtime": 1777067614.2368867,
+    "ast_hash": "176662cfb35f5dfefda1bad11e8c7647",
+    "semantic_hash": "176662cfb35f5dfefda1bad11e8c7647"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\events\\subscription-upgraded.event.ts": {
+    "mtime": 1777067611.4507618,
+    "ast_hash": "9355f913f33039036b78556d2994a2bc",
+    "semantic_hash": "9355f913f33039036b78556d2994a2bc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\exceptions\\index.ts": {
+    "mtime": 1777636186.3267274,
+    "ast_hash": "2fed091d02167cae5c8b69e74be102ea",
+    "semantic_hash": "2fed091d02167cae5c8b69e74be102ea"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\exceptions\\invalid-plan.exception.ts": {
+    "mtime": 1777067591.314165,
+    "ast_hash": "2e222c41e894408421e2dfc9381a51c9",
+    "semantic_hash": "2e222c41e894408421e2dfc9381a51c9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\exceptions\\plan-not-found.exception.ts": {
+    "mtime": 1777636184.7323062,
+    "ast_hash": "e7099860724feae360e890eb68fabc3c",
+    "semantic_hash": "e7099860724feae360e890eb68fabc3c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\exceptions\\subscription-already-active.exception.ts": {
+    "mtime": 1777067594.9676142,
+    "ast_hash": "ee56d2290176d8d8834188aec558bd6e",
+    "semantic_hash": "ee56d2290176d8d8834188aec558bd6e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\exceptions\\subscription-not-found.exception.ts": {
+    "mtime": 1777067587.6468072,
+    "ast_hash": "9edeb3a6bfa8fe4f850df678aa4b9e46",
+    "semantic_hash": "9edeb3a6bfa8fe4f850df678aa4b9e46"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\repositories\\index.ts": {
+    "mtime": 1777067625.0443504,
+    "ast_hash": "9d82b94ffa97c6741ffa7bf40da96827",
+    "semantic_hash": "9d82b94ffa97c6741ffa7bf40da96827"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\repositories\\subscription.repository.ts": {
+    "mtime": 1777469236.5925055,
+    "ast_hash": "db242fc62b0788e493d8b7ce971a1edf",
+    "semantic_hash": "db242fc62b0788e493d8b7ce971a1edf"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\value-objects\\index.ts": {
+    "mtime": 1777067607.2797618,
+    "ast_hash": "8d48a75769d9659b42a89e47e197141e",
+    "semantic_hash": "8d48a75769d9659b42a89e47e197141e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\value-objects\\subscription-plan.value-object.ts": {
+    "mtime": 1777067600.2563176,
+    "ast_hash": "bfc977bd17a52104cfe6bd24f50c5c01",
+    "semantic_hash": "bfc977bd17a52104cfe6bd24f50c5c01"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\domain\\value-objects\\subscription-status.value-object.ts": {
+    "mtime": 1777067604.530474,
+    "ast_hash": "7a9b4f540c36ecf36a8067e23cbf18fe",
+    "semantic_hash": "7a9b4f540c36ecf36a8067e23cbf18fe"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\index.ts": {
+    "mtime": 1777636308.1078172,
+    "ast_hash": "3851aafbc8110b1da9cab898de0834a7",
+    "semantic_hash": "3851aafbc8110b1da9cab898de0834a7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\event-handlers\\index.ts": {
+    "mtime": 1777636303.6400828,
+    "ast_hash": "ad6d8f9dffd589f4f815642103896487",
+    "semantic_hash": "ad6d8f9dffd589f4f815642103896487"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\event-handlers\\payment-completed.handler.ts": {
+    "mtime": 1777636300.2070704,
+    "ast_hash": "f8fb17cab328c571d282e37dc1863113",
+    "semantic_hash": "f8fb17cab328c571d282e37dc1863113"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\event-handlers\\payment-failed.handler.ts": {
+    "mtime": 1777636302.911935,
+    "ast_hash": "4b23a6321b6d279c3a002594a28406a5",
+    "semantic_hash": "4b23a6321b6d279c3a002594a28406a5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777067691.1211848,
+    "ast_hash": "9d82b94ffa97c6741ffa7bf40da96827",
+    "semantic_hash": "9d82b94ffa97c6741ffa7bf40da96827"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\infrastructure\\repositories\\subscription.repository.ts": {
+    "mtime": 1777557064.163988,
+    "ast_hash": "a9df0732c505a4eff82870f575bb4f17",
+    "semantic_hash": "a9df0732c505a4eff82870f575bb4f17"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\index.ts": {
+    "mtime": 1777067711.5932415,
+    "ast_hash": "2972d14432f2d7df75e7ab16e2eabdc1",
+    "semantic_hash": "2972d14432f2d7df75e7ab16e2eabdc1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\subscriptions.controller.ts": {
+    "mtime": 1777396293.6799314,
+    "ast_hash": "fa7351dce5b8a41c3c842c23eb2044dd",
+    "semantic_hash": "fa7351dce5b8a41c3c842c23eb2044dd"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\dto\\index.ts": {
+    "mtime": 1777067698.1648924,
+    "ast_hash": "7a548320e03f5e40d0bf4990725386d4",
+    "semantic_hash": "7a548320e03f5e40d0bf4990725386d4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\dto\\upgrade-subscription.request.dto.ts": {
+    "mtime": 1777467516.8148284,
+    "ast_hash": "426c43eddba40ccf4edf603b5394daaa",
+    "semantic_hash": "426c43eddba40ccf4edf603b5394daaa"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\presenters\\index.ts": {
+    "mtime": 1777067704.9297218,
+    "ast_hash": "d4cc0c30d40042f1a4264669d0b3132f",
+    "semantic_hash": "d4cc0c30d40042f1a4264669d0b3132f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\subscriptions\\interface\\presenters\\subscription.presenter.ts": {
+    "mtime": 1777639403.138844,
+    "ast_hash": "76eb0a84703b270539e6229de8a84dfb",
+    "semantic_hash": "76eb0a84703b270539e6229de8a84dfb"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\transactions.module.ts": {
+    "mtime": 1777957251.074825,
+    "ast_hash": "bfa0bdf8aa9522c17fab4071168dd85d",
+    "semantic_hash": "bfa0bdf8aa9522c17fab4071168dd85d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\index.ts": {
+    "mtime": 1777655800.5188642,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\index.ts": {
+    "mtime": 1777957143.7663257,
+    "ast_hash": "118423c941384aba2fedba410615495c",
+    "semantic_hash": "118423c941384aba2fedba410615495c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\create-transaction\\create-transaction.command.ts": {
+    "mtime": 1777673531.3208573,
+    "ast_hash": "ee259e6e71d8201ff139cd7fbd2a3d42",
+    "semantic_hash": "ee259e6e71d8201ff139cd7fbd2a3d42"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\create-transaction\\create-transaction.handler.ts": {
+    "mtime": 1777779384.1111317,
+    "ast_hash": "44c7e302724b145fc6d1a2692131a17b",
+    "semantic_hash": "44c7e302724b145fc6d1a2692131a17b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\create-transaction\\index.ts": {
+    "mtime": 1777655773.3268328,
+    "ast_hash": "b169fa10f436b74495663ee1f357a330",
+    "semantic_hash": "b169fa10f436b74495663ee1f357a330"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\delete-transaction\\delete-transaction.command.ts": {
+    "mtime": 1777655776.7264647,
+    "ast_hash": "fb64feb351ad4e1eacc20e3d6c982a60",
+    "semantic_hash": "fb64feb351ad4e1eacc20e3d6c982a60"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\delete-transaction\\delete-transaction.handler.ts": {
+    "mtime": 1777779385.402857,
+    "ast_hash": "66ec9329bbedfd83e30f89969b54eef2",
+    "semantic_hash": "66ec9329bbedfd83e30f89969b54eef2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\delete-transaction\\index.ts": {
+    "mtime": 1777655786.6736135,
+    "ast_hash": "235cbacf684fc9c0178107c871775bb4",
+    "semantic_hash": "235cbacf684fc9c0178107c871775bb4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\edit-transaction\\edit-transaction.command.ts": {
+    "mtime": 1777957101.858246,
+    "ast_hash": "15ddf88d6ab565043608ae68676bf319",
+    "semantic_hash": "15ddf88d6ab565043608ae68676bf319"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\edit-transaction\\edit-transaction.handler.ts": {
+    "mtime": 1777957136.5383546,
+    "ast_hash": "42e718cc17e00c29e37346f514a50e94",
+    "semantic_hash": "42e718cc17e00c29e37346f514a50e94"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\commands\\edit-transaction\\index.ts": {
+    "mtime": 1777957140.507042,
+    "ast_hash": "1de7df62640ad7696c3599a29d2f50ff",
+    "semantic_hash": "1de7df62640ad7696c3599a29d2f50ff"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\dto\\account-entry.dto.ts": {
+    "mtime": 1777655748.916297,
+    "ast_hash": "cfb3c2ad8cd1b317759fe2a474e0adf9",
+    "semantic_hash": "cfb3c2ad8cd1b317759fe2a474e0adf9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\dto\\index.ts": {
+    "mtime": 1777655751.2225773,
+    "ast_hash": "e05fa4b8f9050d7f224393c11ebec792",
+    "semantic_hash": "e05fa4b8f9050d7f224393c11ebec792"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\dto\\transaction.dto.ts": {
+    "mtime": 1777957050.511866,
+    "ast_hash": "2b644be922875b1bcf1c934fdea41645",
+    "semantic_hash": "2b644be922875b1bcf1c934fdea41645"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\mappers\\transaction.mapper.ts": {
+    "mtime": 1777957056.7356222,
+    "ast_hash": "c4eafa90a0164183b08e67ee8d554b63",
+    "semantic_hash": "c4eafa90a0164183b08e67ee8d554b63"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\index.ts": {
+    "mtime": 1777957234.6347017,
+    "ast_hash": "296fb70f56158d4a324d6f904ed05244",
+    "semantic_hash": "296fb70f56158d4a324d6f904ed05244"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-suggestions\\get-suggestions.handler.ts": {
+    "mtime": 1777957224.6615422,
+    "ast_hash": "b0fd40dee4462b18db2f5c0bba2000c4",
+    "semantic_hash": "b0fd40dee4462b18db2f5c0bba2000c4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-suggestions\\get-suggestions.query.ts": {
+    "mtime": 1777957213.5938506,
+    "ast_hash": "8d5938cf8c66656eaef8f165b822a96d",
+    "semantic_hash": "8d5938cf8c66656eaef8f165b822a96d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-suggestions\\index.ts": {
+    "mtime": 1777957227.7770805,
+    "ast_hash": "7a3b3bd088931e08b878b433e0907e3c",
+    "semantic_hash": "7a3b3bd088931e08b878b433e0907e3c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transaction\\get-transaction.handler.ts": {
+    "mtime": 1777655793.7950606,
+    "ast_hash": "ef2da9897f17dc79d89e4832644fb9f8",
+    "semantic_hash": "ef2da9897f17dc79d89e4832644fb9f8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transaction\\get-transaction.query.ts": {
+    "mtime": 1777655790.6614792,
+    "ast_hash": "0f46eb31b30c05bf77ef0669a8b307ac",
+    "semantic_hash": "0f46eb31b30c05bf77ef0669a8b307ac"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transaction\\index.ts": {
+    "mtime": 1777655794.1209948,
+    "ast_hash": "79741878dacdb7f186ba97314862f94a",
+    "semantic_hash": "79741878dacdb7f186ba97314862f94a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transactions\\get-transactions.handler.ts": {
+    "mtime": 1777957160.3863199,
+    "ast_hash": "a89d757a584accff9e40f716db9c93f8",
+    "semantic_hash": "a89d757a584accff9e40f716db9c93f8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transactions\\get-transactions.query.ts": {
+    "mtime": 1777957153.8985596,
+    "ast_hash": "c1fbfb072cc85727e400461f5e3b0c9e",
+    "semantic_hash": "c1fbfb072cc85727e400461f5e3b0c9e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\application\\queries\\get-transactions\\index.ts": {
+    "mtime": 1777655799.1740296,
+    "ast_hash": "8ee0291954b194a989efa9e6f99d41f8",
+    "semantic_hash": "8ee0291954b194a989efa9e6f99d41f8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\index.ts": {
+    "mtime": 1777680543.9982681,
+    "ast_hash": "1bf057a0f76854153c04f41f8dc55f58",
+    "semantic_hash": "1bf057a0f76854153c04f41f8dc55f58"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\entities\\account-entry.entity.ts": {
+    "mtime": 1777655732.2078705,
+    "ast_hash": "01becef9a5f2bbdec9b7d7e854cb5869",
+    "semantic_hash": "01becef9a5f2bbdec9b7d7e854cb5869"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\entities\\index.ts": {
+    "mtime": 1777655734.3663082,
+    "ast_hash": "f3269d303ac2a8f430971ea913764577",
+    "semantic_hash": "f3269d303ac2a8f430971ea913764577"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\entities\\loan-record.entity.ts": {
+    "mtime": 1777655733.8640347,
+    "ast_hash": "f2530bb39a39656931d204c72c61aeb2",
+    "semantic_hash": "f2530bb39a39656931d204c72c61aeb2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\entities\\transaction.entity.ts": {
+    "mtime": 1777957032.7784195,
+    "ast_hash": "ff395f7be35f63bac65b039ab3432063",
+    "semantic_hash": "ff395f7be35f63bac65b039ab3432063"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\events\\index.ts": {
+    "mtime": 1777680530.9260843,
+    "ast_hash": "1cc7f326e3766b2a048b66641799c36b",
+    "semantic_hash": "1cc7f326e3766b2a048b66641799c36b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\events\\transaction-created.event.ts": {
+    "mtime": 1777680511.1611886,
+    "ast_hash": "5e794164868e1314aedbd64cdeb1b297",
+    "semantic_hash": "5e794164868e1314aedbd64cdeb1b297"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\events\\transaction-deleted.event.ts": {
+    "mtime": 1777680516.304234,
+    "ast_hash": "0f7a786da613e82ae4421de0cb6fac59",
+    "semantic_hash": "0f7a786da613e82ae4421de0cb6fac59"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\exceptions\\index.ts": {
+    "mtime": 1777655738.5406406,
+    "ast_hash": "a040ccb61799e4752540fb181893d952",
+    "semantic_hash": "a040ccb61799e4752540fb181893d952"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\exceptions\\transaction-not-found.exception.ts": {
+    "mtime": 1777655737.7820566,
+    "ast_hash": "1ec53522c63b7d06520c2cf86c3e02a0",
+    "semantic_hash": "1ec53522c63b7d06520c2cf86c3e02a0"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\repositories\\index.ts": {
+    "mtime": 1777655744.325958,
+    "ast_hash": "8cf9656276f3655813edb045df55aa09",
+    "semantic_hash": "8cf9656276f3655813edb045df55aa09"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\repositories\\transaction.repository.ts": {
+    "mtime": 1777957045.2425106,
+    "ast_hash": "ad24dc7a0f2b0bd26f3b818b6d72c2be",
+    "semantic_hash": "ad24dc7a0f2b0bd26f3b818b6d72c2be"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\value-objects\\index.ts": {
+    "mtime": 1777655721.4705155,
+    "ast_hash": "7e8cdf53c742b38c9a1e10b8650623ab",
+    "semantic_hash": "7e8cdf53c742b38c9a1e10b8650623ab"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\domain\\value-objects\\transaction-type.value-object.ts": {
+    "mtime": 1777655720.8304696,
+    "ast_hash": "27b3f341f5e5a5b2495f44012d9c5dbe",
+    "semantic_hash": "27b3f341f5e5a5b2495f44012d9c5dbe"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\infrastructure\\index.ts": {
+    "mtime": 1777655825.52933,
+    "ast_hash": "883719169e660b4a32df63362d9da229",
+    "semantic_hash": "883719169e660b4a32df63362d9da229"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\infrastructure\\repositories\\index.ts": {
+    "mtime": 1777655825.0780122,
+    "ast_hash": "8cf9656276f3655813edb045df55aa09",
+    "semantic_hash": "8cf9656276f3655813edb045df55aa09"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\infrastructure\\repositories\\transaction.repository.ts": {
+    "mtime": 1777957097.678463,
+    "ast_hash": "b29837a1e227c8e9c130f230d9d3037f",
+    "semantic_hash": "b29837a1e227c8e9c130f230d9d3037f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\index.ts": {
+    "mtime": 1777655840.425791,
+    "ast_hash": "5af217e5d9d288acb6886785f067525c",
+    "semantic_hash": "5af217e5d9d288acb6886785f067525c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\transactions.controller.ts": {
+    "mtime": 1777957243.3055153,
+    "ast_hash": "f1ebcc4482d90c1290b4a0082260e369",
+    "semantic_hash": "f1ebcc4482d90c1290b4a0082260e369"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\dto\\create-transaction.request.dto.ts": {
+    "mtime": 1777655830.0367258,
+    "ast_hash": "9b852352f87b09073f15a2bec8ef3d6d",
+    "semantic_hash": "9b852352f87b09073f15a2bec8ef3d6d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\dto\\edit-transaction.request.dto.ts": {
+    "mtime": 1777957173.0894854,
+    "ast_hash": "c5c30e581d1018eb11b19f7db8c3d37e",
+    "semantic_hash": "c5c30e581d1018eb11b19f7db8c3d37e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\dto\\index.ts": {
+    "mtime": 1777957179.1315155,
+    "ast_hash": "380ab33bb5e6d342033efd1c03d91a48",
+    "semantic_hash": "380ab33bb5e6d342033efd1c03d91a48"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\transactions\\interface\\filters\\transaction-exception.filter.ts": {
+    "mtime": 1777655832.7623084,
+    "ast_hash": "d32556175eccdd7679b142264da59928",
+    "semantic_hash": "d32556175eccdd7679b142264da59928"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\workspace-invitations.module.ts": {
+    "mtime": 1777711411.1935425,
+    "ast_hash": "0bc8f68968d359af76a0e15a157b51a1",
+    "semantic_hash": "0bc8f68968d359af76a0e15a157b51a1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\accept-invitation\\accept-invitation.command.ts": {
+    "mtime": 1777711325.3608973,
+    "ast_hash": "463723bb48fcb1339c7a2bc1f3ad097f",
+    "semantic_hash": "463723bb48fcb1339c7a2bc1f3ad097f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\accept-invitation\\accept-invitation.handler.ts": {
+    "mtime": 1777711335.608828,
+    "ast_hash": "196b89aafceca9cef336cecba5e12f19",
+    "semantic_hash": "196b89aafceca9cef336cecba5e12f19"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\cancel-invitation\\cancel-invitation.command.ts": {
+    "mtime": 1777711350.9508953,
+    "ast_hash": "4ff693b99f054e76b6ec356d1f46e026",
+    "semantic_hash": "4ff693b99f054e76b6ec356d1f46e026"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\cancel-invitation\\cancel-invitation.handler.ts": {
+    "mtime": 1777711357.013883,
+    "ast_hash": "97e2adc34eb6505f1881639762bdf648",
+    "semantic_hash": "97e2adc34eb6505f1881639762bdf648"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\decline-invitation\\decline-invitation.command.ts": {
+    "mtime": 1777711341.8466468,
+    "ast_hash": "a70d441bab7cc0b7594cd5a1abeae349",
+    "semantic_hash": "a70d441bab7cc0b7594cd5a1abeae349"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\decline-invitation\\decline-invitation.handler.ts": {
+    "mtime": 1777711347.6732051,
+    "ast_hash": "23592fcab76f2377f14555e36460c507",
+    "semantic_hash": "23592fcab76f2377f14555e36460c507"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\invite-member\\invite-member.command.ts": {
+    "mtime": 1777711305.6718872,
+    "ast_hash": "003cb664361d7f91afa7711df519d406",
+    "semantic_hash": "003cb664361d7f91afa7711df519d406"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\commands\\invite-member\\invite-member.handler.ts": {
+    "mtime": 1777711320.3670428,
+    "ast_hash": "a4a62b09c9a8578a3fb275d9dd55ef3d",
+    "semantic_hash": "a4a62b09c9a8578a3fb275d9dd55ef3d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\dto\\index.ts": {
+    "mtime": 1777711296.6309998,
+    "ast_hash": "f4480fc0a095511d8b9fd50a29186cc6",
+    "semantic_hash": "f4480fc0a095511d8b9fd50a29186cc6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\mappers\\invitation.mapper.ts": {
+    "mtime": 1777711300.8158784,
+    "ast_hash": "567badaa0def7165abbc181af7bdf264",
+    "semantic_hash": "567badaa0def7165abbc181af7bdf264"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\queries\\list-invitations\\list-invitations.handler.ts": {
+    "mtime": 1777711366.1189744,
+    "ast_hash": "55d6fddc3ff42d98c098dcdb47be2e73",
+    "semantic_hash": "55d6fddc3ff42d98c098dcdb47be2e73"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\application\\queries\\list-invitations\\list-invitations.query.ts": {
+    "mtime": 1777711360.1634219,
+    "ast_hash": "648d66da39f5925a9051cc96065647f3",
+    "semantic_hash": "648d66da39f5925a9051cc96065647f3"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\domain\\index.ts": {
+    "mtime": 1777711292.8783357,
+    "ast_hash": "9319008ae1bfc3b953347a9fd7343c57",
+    "semantic_hash": "9319008ae1bfc3b953347a9fd7343c57"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\domain\\entities\\workspace-invitation.entity.ts": {
+    "mtime": 1777711280.299215,
+    "ast_hash": "01f753df85c520b5a8c92787d72c4410",
+    "semantic_hash": "01f753df85c520b5a8c92787d72c4410"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\domain\\exceptions\\index.ts": {
+    "mtime": 1777711285.6599257,
+    "ast_hash": "eec69c1af86681cf0afdb81d28e32554",
+    "semantic_hash": "eec69c1af86681cf0afdb81d28e32554"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\domain\\repositories\\invitation.repository.ts": {
+    "mtime": 1777711289.9970286,
+    "ast_hash": "b1bd75126971f89f9da1c078dfbd7ca1",
+    "semantic_hash": "b1bd75126971f89f9da1c078dfbd7ca1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\infrastructure\\repositories\\invitation.repository.ts": {
+    "mtime": 1777711376.6493442,
+    "ast_hash": "5fa4d6d4640fa4f2305dc3b93c2ac88b",
+    "semantic_hash": "5fa4d6d4640fa4f2305dc3b93c2ac88b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\interface\\controllers\\workspace-invitations.controller.ts": {
+    "mtime": 1777711391.9258664,
+    "ast_hash": "2c1d11efdf92b27f25e8f3117c1f570a",
+    "semantic_hash": "2c1d11efdf92b27f25e8f3117c1f570a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspace-invitations\\interface\\filters\\invitation-exception.filter.ts": {
+    "mtime": 1777711382.7842646,
+    "ast_hash": "3b02fa610815b625984fef8029697bd4",
+    "semantic_hash": "3b02fa610815b625984fef8029697bd4"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\workspaces.module.ts": {
+    "mtime": 1779348000.4368215,
+    "ast_hash": "fb81ded8acc6edbe000d0e7cccc6f9a1",
+    "semantic_hash": "fb81ded8acc6edbe000d0e7cccc6f9a1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\index.ts": {
+    "mtime": 1776719569.2320886,
+    "ast_hash": "9ac30b5cf23744d820abac608fdc4b7a",
+    "semantic_hash": "9ac30b5cf23744d820abac608fdc4b7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\index.ts": {
+    "mtime": 1779347979.0545456,
+    "ast_hash": "143ad733099bad8e0ce3e9f6e60263c2",
+    "semantic_hash": "143ad733099bad8e0ce3e9f6e60263c2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\change-member-role\\change-member-role.command.ts": {
+    "mtime": 1777759696.2505815,
+    "ast_hash": "cff8ea15c5ab805b4f01291a8f0b4bb2",
+    "semantic_hash": "cff8ea15c5ab805b4f01291a8f0b4bb2"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\change-member-role\\change-member-role.handler.ts": {
+    "mtime": 1777759704.6540349,
+    "ast_hash": "32066ddb5c0e98f712ada2ea9983d100",
+    "semantic_hash": "32066ddb5c0e98f712ada2ea9983d100"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\complete-workspace-setup\\complete-workspace-setup.command.ts": {
+    "mtime": 1779347966.3607602,
+    "ast_hash": "0d4e13e00c812346f826418b4b96ee84",
+    "semantic_hash": "0d4e13e00c812346f826418b4b96ee84"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\complete-workspace-setup\\complete-workspace-setup.handler.ts": {
+    "mtime": 1779347974.4979265,
+    "ast_hash": "4c3b19511ea223852f7397ea899c0292",
+    "semantic_hash": "4c3b19511ea223852f7397ea899c0292"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\create-workspace\\create-workspace.command.ts": {
+    "mtime": 1776719558.535585,
+    "ast_hash": "0d77b60de6e00f6088c673b0f8560ed1",
+    "semantic_hash": "0d77b60de6e00f6088c673b0f8560ed1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\create-workspace\\create-workspace.handler.ts": {
+    "mtime": 1779347944.9469995,
+    "ast_hash": "8943954b9689599e7c667ffa8cd5d05e",
+    "semantic_hash": "8943954b9689599e7c667ffa8cd5d05e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\remove-member\\remove-member.command.ts": {
+    "mtime": 1777759707.9673865,
+    "ast_hash": "d153163993fe55c89c5e8eaa1c8a1e53",
+    "semantic_hash": "d153163993fe55c89c5e8eaa1c8a1e53"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\remove-member\\remove-member.handler.ts": {
+    "mtime": 1777759714.793151,
+    "ast_hash": "14ea91aae2f42794f9ab28592a26155d",
+    "semantic_hash": "14ea91aae2f42794f9ab28592a26155d"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\rename-workspace\\index.ts": {
+    "mtime": 1777465302.7255056,
+    "ast_hash": "96202983d7eadb50ac66552b166f6a7a",
+    "semantic_hash": "96202983d7eadb50ac66552b166f6a7a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\rename-workspace\\rename-workspace.command.ts": {
+    "mtime": 1777465302.0016098,
+    "ast_hash": "66984bba6f748b4b61d9ef68e3f1e90a",
+    "semantic_hash": "66984bba6f748b4b61d9ef68e3f1e90a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\rename-workspace\\rename-workspace.handler.ts": {
+    "mtime": 1779347949.7160628,
+    "ast_hash": "62464ab4df855dfda469bbb6195bcf86",
+    "semantic_hash": "62464ab4df855dfda469bbb6195bcf86"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\update-workspace-settings\\update-workspace-settings.command.ts": {
+    "mtime": 1777960451.866788,
+    "ast_hash": "347159771a718fd48d28d5bd32c9175e",
+    "semantic_hash": "347159771a718fd48d28d5bd32c9175e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\commands\\update-workspace-settings\\update-workspace-settings.handler.ts": {
+    "mtime": 1779347953.9780285,
+    "ast_hash": "febaa11dbafad0389cfcea5a6ccdc1a6",
+    "semantic_hash": "febaa11dbafad0389cfcea5a6ccdc1a6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\dto\\index.ts": {
+    "mtime": 1777759679.8728757,
+    "ast_hash": "cd6f818cd2ba56d862ef985284bbea82",
+    "semantic_hash": "cd6f818cd2ba56d862ef985284bbea82"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\dto\\workspace-member.dto.ts": {
+    "mtime": 1777759673.3313613,
+    "ast_hash": "307abd4b6482ec1f2d89ad95d5e2ad57",
+    "semantic_hash": "307abd4b6482ec1f2d89ad95d5e2ad57"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\dto\\workspace.dto.ts": {
+    "mtime": 1779347939.6488068,
+    "ast_hash": "315729c50719bceac44a353b038be7f5",
+    "semantic_hash": "315729c50719bceac44a353b038be7f5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\index.ts": {
+    "mtime": 1776719567.9671817,
+    "ast_hash": "ac9b3dbce90918f495e1173325dc87d5",
+    "semantic_hash": "ac9b3dbce90918f495e1173325dc87d5"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\get-user-workspaces\\get-user-workspaces.handler.ts": {
+    "mtime": 1779347962.9505029,
+    "ast_hash": "baa958fe821ca52fa7a7974af9e69846",
+    "semantic_hash": "baa958fe821ca52fa7a7974af9e69846"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\get-user-workspaces\\get-user-workspaces.query.ts": {
+    "mtime": 1776719566.0721104,
+    "ast_hash": "909a108f5ff2fbad1016797b75941271",
+    "semantic_hash": "909a108f5ff2fbad1016797b75941271"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\get-workspace\\get-workspace.handler.ts": {
+    "mtime": 1779347958.5844963,
+    "ast_hash": "b19999ae81e3a428a909970821c4320b",
+    "semantic_hash": "b19999ae81e3a428a909970821c4320b"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\get-workspace\\get-workspace.query.ts": {
+    "mtime": 1776719563.4576561,
+    "ast_hash": "582a72e0a4a741584eefd83593621fb7",
+    "semantic_hash": "582a72e0a4a741584eefd83593621fb7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\list-members\\list-members.handler.ts": {
+    "mtime": 1777759691.6764011,
+    "ast_hash": "948a603ec9697235ced2ffb24b3d9277",
+    "semantic_hash": "948a603ec9697235ced2ffb24b3d9277"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\application\\queries\\list-members\\list-members.query.ts": {
+    "mtime": 1777759683.6986835,
+    "ast_hash": "b9ea1236534b315e209b828ee4bb221c",
+    "semantic_hash": "b9ea1236534b315e209b828ee4bb221c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\index.ts": {
+    "mtime": 1776719553.976911,
+    "ast_hash": "f5b55540187ffe43b1afac8cc1bd96d1",
+    "semantic_hash": "f5b55540187ffe43b1afac8cc1bd96d1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\entities\\index.ts": {
+    "mtime": 1776719550.8711152,
+    "ast_hash": "33187f99a3a5b601903eee9836a823c9",
+    "semantic_hash": "33187f99a3a5b601903eee9836a823c9"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\entities\\workspace-member.entity.ts": {
+    "mtime": 1776719550.8248787,
+    "ast_hash": "338b0db804a310b62ede20691bb76e1f",
+    "semantic_hash": "338b0db804a310b62ede20691bb76e1f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\entities\\workspace.entity.ts": {
+    "mtime": 1779347924.1544063,
+    "ast_hash": "6eccdf4a2cebd9ce24a3ff27e9bc40f6",
+    "semantic_hash": "6eccdf4a2cebd9ce24a3ff27e9bc40f6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\events\\index.ts": {
+    "mtime": 1776719553.7830215,
+    "ast_hash": "aea04d83a6106d42e02ac79fc0c97157",
+    "semantic_hash": "aea04d83a6106d42e02ac79fc0c97157"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\events\\member-added.event.ts": {
+    "mtime": 1776719553.1211803,
+    "ast_hash": "3952e9989a8e88710e4eb04dc8f295e7",
+    "semantic_hash": "3952e9989a8e88710e4eb04dc8f295e7"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\events\\workspace-created.event.ts": {
+    "mtime": 1776719552.3570209,
+    "ast_hash": "3f1205388b0b2fdb36a08f836ded8bf1",
+    "semantic_hash": "3f1205388b0b2fdb36a08f836ded8bf1"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\exceptions\\index.ts": {
+    "mtime": 1776719542.0271614,
+    "ast_hash": "c299017d11c08bff52076d2918b33287",
+    "semantic_hash": "c299017d11c08bff52076d2918b33287"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\exceptions\\invalid-workspace-role.exception.ts": {
+    "mtime": 1776719540.6782687,
+    "ast_hash": "5ade77eaf040cc4e82f42c543e7e1148",
+    "semantic_hash": "5ade77eaf040cc4e82f42c543e7e1148"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\exceptions\\max-workspaces-exceeded.exception.ts": {
+    "mtime": 1776719541.677922,
+    "ast_hash": "d67a372528cceeadf689eccfa9c77fed",
+    "semantic_hash": "d67a372528cceeadf689eccfa9c77fed"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\exceptions\\max-workspaces-exceeded.ts": {
+    "mtime": 1777067915.11024,
+    "ast_hash": "cfe291a3d681995320ada9fc07fc4c91",
+    "semantic_hash": "cfe291a3d681995320ada9fc07fc4c91"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\exceptions\\workspace-not-found.exception.ts": {
+    "mtime": 1776719540.5313182,
+    "ast_hash": "b942308355541da6ec7050b789138e72",
+    "semantic_hash": "b942308355541da6ec7050b789138e72"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\repositories\\index.ts": {
+    "mtime": 1776719551.6011214,
+    "ast_hash": "df2c59285f8200f27b339b46998b4940",
+    "semantic_hash": "df2c59285f8200f27b339b46998b4940"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\repositories\\workspace.repository.ts": {
+    "mtime": 1777638194.8908098,
+    "ast_hash": "66ce55574a10b9e7165b9091ac9b231e",
+    "semantic_hash": "66ce55574a10b9e7165b9091ac9b231e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\value-objects\\currency.value-object.ts": {
+    "mtime": 1776719544.90032,
+    "ast_hash": "d3bf06d1b4623a6391f8a4bc7c180b6c",
+    "semantic_hash": "d3bf06d1b4623a6391f8a4bc7c180b6c"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\value-objects\\index.ts": {
+    "mtime": 1776719545.9503398,
+    "ast_hash": "f59d9b481422b43568adfd2857c87c8f",
+    "semantic_hash": "f59d9b481422b43568adfd2857c87c8f"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\domain\\value-objects\\workspace-role.value-object.ts": {
+    "mtime": 1777776880.0901525,
+    "ast_hash": "d9ffb389680f03e33c6fde0f3f20e63a",
+    "semantic_hash": "d9ffb389680f03e33c6fde0f3f20e63a"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\infrastructure\\index.ts": {
+    "mtime": 1776719583.2750602,
+    "ast_hash": "97368b3e71cac07aa00a6bb190a824db",
+    "semantic_hash": "97368b3e71cac07aa00a6bb190a824db"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\infrastructure\\repositories\\workspace.repository.ts": {
+    "mtime": 1779347934.7087996,
+    "ast_hash": "18d2680e3fea1fcc88877e2693a00d6e",
+    "semantic_hash": "18d2680e3fea1fcc88877e2693a00d6e"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\index.ts": {
+    "mtime": 1776719577.3044944,
+    "ast_hash": "9fc87062a5d4a6a540316fc349815080",
+    "semantic_hash": "9fc87062a5d4a6a540316fc349815080"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\workspace-members.controller.ts": {
+    "mtime": 1777759731.8229961,
+    "ast_hash": "df8ca7a17fae32175818fc7b38083648",
+    "semantic_hash": "df8ca7a17fae32175818fc7b38083648"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\workspaces.controller.ts": {
+    "mtime": 1779347992.4653118,
+    "ast_hash": "fe9a318206d3bca474f4cdfbcc68c632",
+    "semantic_hash": "fe9a318206d3bca474f4cdfbcc68c632"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\dto\\create-workspace.request.dto.ts": {
+    "mtime": 1776719764.8599875,
+    "ast_hash": "247fd558f217b9682559d9c49c1970d6",
+    "semantic_hash": "247fd558f217b9682559d9c49c1970d6"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\dto\\index.ts": {
+    "mtime": 1777960473.8926504,
+    "ast_hash": "94acd0a2ce9fe6cf11701380d87b04f8",
+    "semantic_hash": "94acd0a2ce9fe6cf11701380d87b04f8"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\dto\\rename-workspace.request.dto.ts": {
+    "mtime": 1777465338.7155385,
+    "ast_hash": "35a29dfc86f771ae75513d695f2e62dc",
+    "semantic_hash": "35a29dfc86f771ae75513d695f2e62dc"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\dto\\update-workspace-settings.request.dto.ts": {
+    "mtime": 1777960466.1921523,
+    "ast_hash": "662874c8b89d97f035c5679375471580",
+    "semantic_hash": "662874c8b89d97f035c5679375471580"
+  },
+  "D:\\2022\\git\\bills\\api.bills\\src\\modules\\workspaces\\interface\\filters\\workspace-exception.filter.ts": {
+    "mtime": 1776729464.8879716,
+    "ast_hash": "c955e6a29f5cc21ba862c24e0ea98438",
+    "semantic_hash": "c955e6a29f5cc21ba862c24e0ea98438"
+  }
+}

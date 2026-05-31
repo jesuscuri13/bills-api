@@ -1,0 +1,32 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": "../",
+  "testEnvironment": "node",
+  "testRegex": "test/.*\\.e2e-spec\\.ts$",
+  "moduleNameMapper": {
+    "^@modules/(.*)$": "<rootDir>/src/modules/$1",
+    "^@common/(.*)$": "<rootDir>/src/common/$1"
+  },
+  "moduleDirectories": ["node_modules"],
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "transformIgnorePatterns": ["/node_modules/(?!(uuid)/)"],
+  "testPathIgnorePatterns": ["/node_modules/", "/dist/"],
+  "collectCoverageFrom": [
+    "src/**/*.(t|j)s"
+  ],
+  "preset": "ts-jest",
+  "globals": {
+    "ts-jest": {
+      "useESM": true,
+      "tsconfig": {
+        "baseUrl": "./src",
+        "paths": {
+          "@modules/*": ["modules/*"],
+          "@common/*": ["common/*"]
+        }
+      }
+    }
+  }
+}

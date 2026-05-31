@@ -1,0 +1,78 @@
+# Dependencies y build outputs
+/node_modules
+/dist
+/coverage
+/.next
+/build
+/out
+
+# Environment & Credentials
+.env*
+.env.local
+.env.*.local
+.env.production.local
+.env.test.local
+secrets.json
+credentials.json
+.vault
+*.pem
+*.key
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.prettierignore
+.eslintignore
+
+# Testing
+.mocha
+jest.cache
+**/*.test.log
+cypress/screenshots
+cypress/videos
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary & Cache
+.cache/
+tmp/
+temp/
+*.tmp
+dist-ssr/
+.turbo
+.next
+out/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+.rdb
+
+# System
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+.gitkeep
+
+# CI/CD
+.github/workflows/*.log
+.gitlab-ci.local.yml
+
+# Misc
+TODO.md
+NOTES.md
+*.md.bak
+.pendingchanges

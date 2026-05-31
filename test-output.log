@@ -1,0 +1,2565 @@
+
+> api.bills@0.0.1 test:e2e
+> npm run db:test:setup && cross-env NODE_ENV=test dotenv -e .env.test -- jest --config ./jest.config.e2e.js
+
+
+> api.bills@0.0.1 db:test:setup
+> ts-node scripts/setup-test-db.ts
+
+🔄 Setting up test database...
+📍 Database: mysql://root:@localhost:3306/db_bills_tests
+📦 Applying schema to database...
+Loaded Prisma config from prisma.config.ts.
+
+Prisma config detected, skipping environment variable loading.
+Prisma schema loaded from prisma\schema.prisma
+Datasource "db": MySQL database "db_bills_tests" at "localhost:3306"
+
+The MySQL database "db_bills_tests" at "localhost:3306" was successfully reset.
+
+Your database is now in sync with your Prisma schema. Done in 3.00s
+
+🌱 Seeding test database...
+Seeding database...
+Seed completed successfully
+✅ Test database setup completed!
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:23:29 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:30 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:30 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:37:9)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:30 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:31 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:31 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:23:33 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:33 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:34 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:34 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:34 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:35 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:35 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:36 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:36 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:37 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:37 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:37 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:38 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:38 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:39 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:39 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:40 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:40 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:40 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:41 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:41 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:42 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:42 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:42 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:43 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:43 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:23:45 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:45 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:46 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:46 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:46 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:47 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:47 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:48 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:48 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:49 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:49 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:49 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:50 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:50 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:51 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:51 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to owner@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:53 a. m.   ERROR [RegisterHandler] Failed to send OTP email to guest@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:23:54 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:55 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:55 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:56 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:56 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:57 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:57 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:58 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:58 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:59 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:23:59 a. m.   ERROR [RegisterHandler] Failed to send OTP email to other@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:00 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:00 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:01 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:01 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:02 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:02 a. m.   ERROR [TransactionCommittedSnapshotHandler] Failed to refresh snapshot for workspace mock-uuid-lvr0ywsp3: 
+Invalid `this.prisma.dailySnapshot.upsert()` invocation in
+D:\2022\git\bills\api.bills\src\modules\snapshots\infrastructure\snapshot.service.ts:50:37
+
+  47   ? totalBalance - Number(prev.totalBalance)
+  48   : totalBalance;
+  49 
+→ 50 await this.prisma.dailySnapshot.upsert(
+Foreign key constraint violated on the fields: (`workspace_id`)
+[Nest] 8772  - 22/05/2026, 7:24:02 a. m.   ERROR [RegisterHandler] Failed to send OTP email to txuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:04 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:04 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:05 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:05 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:06 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:06 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:07 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:07 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:07 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:08 a. m.   ERROR [RegisterHandler] Failed to send OTP email to recuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:09 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:10 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:10 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:11 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:11 a. m.   ERROR [RegisterHandler] Failed to send OTP email to other2@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:11 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:12 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:12 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:13 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:13 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:15 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:15 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:16 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:16 a. m.   ERROR [RegisterHandler] Failed to send OTP email to categories@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:18 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:18 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:19 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:19 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:19 a. m.   ERROR [RegisterHandler] Failed to send OTP email to other@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:20 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:20 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:21 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:21 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:21 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:22 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:22 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:23 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:23 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:24 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:24 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:24 a. m.   ERROR [RegisterHandler] Failed to send OTP email to contacts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:26 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:26 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:27 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:27 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:27 a. m.   ERROR [RegisterHandler] Failed to send OTP email to other@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:28 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:28 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:29 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:29 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:29 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:30 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:30 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:31 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:31 a. m.   ERROR [RegisterHandler] Failed to send OTP email to accounts@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:34 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:34 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:35 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:35 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:35 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:36 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:36 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:36 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:37 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:37 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:38 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:38 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:38 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:39 a. m.   ERROR [RegisterHandler] Failed to send OTP email to admin@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:40 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:41 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:41 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:42 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:42 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:43 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:43 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:44 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:44 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:44 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:45 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:45 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:46 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:48 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:48 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:48 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:49 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:49 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:50 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:50 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:51 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:51 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:52 a. m.   ERROR [RegisterHandler] Failed to send OTP email to workspaceuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:53 a. m.   ERROR [RegisterHandler] Failed to send OTP email to outsider@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:24:55 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:55 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:56 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:57 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:58 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:59 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:24:59 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:00 a. m.   ERROR [RegisterHandler] Failed to send OTP email to audituser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:02 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:03 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:03 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:04 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:05 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:05 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:05 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:06 a. m.   ERROR [RegisterHandler] Failed to send OTP email to snapuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:08 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:09 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:10 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:10 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:11 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:11 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:13 a. m.   ERROR [RegisterHandler] Failed to send OTP email to paymentuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.error
+    Culqi checkout error: Error: Culqi checkout error: undefined
+        at CulqiService.createCheckout (D:\2022\git\bills\api.bills\src\modules\payments\infrastructure\culqi\culqi.service.ts:41:15)
+        at processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at InitializePaymentHandler.execute (D:\2022\git\bills\api.bills\src\modules\payments\application\commands\initialize-payment\initialize-payment.handler.ts:66:32)
+        at PaymentsController.initializePayment (D:\2022\git\bills\api.bills\src\modules\payments\interface\payments.controller.ts:49:12)
+        at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+        at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+
+    [0m [90m 44 |[39m       [36mreturn[39m [36mawait[39m response[33m.[39mjson()[33m;[39m
+     [90m 45 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 46 |[39m       console[33m.[39merror([32m'Culqi checkout error:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m               [31m[1m^[22m[39m
+     [90m 47 |[39m       [36mthrow[39m error[33m;[39m
+     [90m 48 |[39m     }
+     [90m 49 |[39m   }[0m
+
+      at CulqiService.createCheckout (src/modules/payments/infrastructure/culqi/culqi.service.ts:46:15)
+      at InitializePaymentHandler.execute (src/modules/payments/application/commands/initialize-payment/initialize-payment.handler.ts:66:32)
+      at PaymentsController.initializePayment (src/modules/payments/interface/payments.controller.ts:49:12)
+      at node_modules/@nestjs/core/router/router-execution-context.js:46:28
+      at node_modules/@nestjs/core/router/router-proxy.js:9:17
+
+[Nest] 8772  - 22/05/2026, 7:25:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to paymentuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to paymentuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:14 a. m.   ERROR [RegisterHandler] Failed to send OTP email to paymentuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:15 a. m.   ERROR [RegisterHandler] Failed to send OTP email to paymentuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:17 a. m.   ERROR [RegisterHandler] Failed to send OTP email to subscriptionuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:17 a. m.   ERROR [RegisterHandler] Failed to send OTP email to subscriptionuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:17 a. m.   ERROR [RegisterHandler] Failed to send OTP email to subscriptionuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:18 a. m.   ERROR [RegisterHandler] Failed to send OTP email to subscriptionuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:18 a. m.   ERROR [RegisterHandler] Failed to send OTP email to subscriptionuser@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:20 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:20 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:21 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:21 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:11:11)
+
+  console.log
+    ║           E2E PAYMENTS TESTS - Culqi Integration              ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:12:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:13:11)
+
+  console.log
+    ✅ Credenciales de Culqi detectadas
+
+      at Object.<anonymous> (test/e2e/setup.ts:33:13)
+
+  console.log
+       API Key: pk_test_cI...
+
+      at Object.<anonymous> (test/e2e/setup.ts:34:13)
+
+  console.log
+       Database: db_bills_tests
+
+      at Object.<anonymous> (test/e2e/setup.ts:35:13)
+
+[Nest] 8772  - 22/05/2026, 7:25:23 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:23 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:24 a. m.   ERROR [RegisterHandler] Failed to send OTP email to user@example.com
+InternalServerErrorException: Failed to send OTP email
+    at EmailService.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\infrastructure\services\email.service.ts:33:13)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at RegisterHandler.sendOtp (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:66:5)
+    at RegisterHandler.execute (D:\2022\git\bills\api.bills\src\modules\auth\application\commands\register\register.handler.ts:56:5)
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at D:\2022\git\bills\api.bills\node_modules\@nestjs\core\router\router-proxy.js:9:17
+[Nest] 8772  - 22/05/2026, 7:25:24 a. m.   ERROR [TransactionCommittedSnapshotHandler] Failed to refresh snapshot for workspace mock-uuid-whxmg8jqq: 
+Invalid `this.prisma.dailySnapshot.findFirst()` invocation in
+D:\2022\git\bills\api.bills\src\modules\snapshots\infrastructure\snapshot.service.ts:41:50
+
+  38 );
+  39 
+  40 // Find previous day's snapshot for diff
+→ 41 const prev = await this.prisma.dailySnapshot.findFirst(
+Response from the Engine was empty
+  console.log
+    
+    ╔════════════════════════════════════════════════════════════════╗
+
+      at Object.<anonymous> (test/e2e/setup.ts:43:11)
+
+  console.log
+    ║                    E2E Tests Completados                        ║
+
+      at Object.<anonymous> (test/e2e/setup.ts:44:11)
+
+  console.log
+    ╚════════════════════════════════════════════════════════════════╝
+
+      at Object.<anonymous> (test/e2e/setup.ts:45:11)
+
+Test Suites: 18 passed, 18 total
+Tests:       172 passed, 172 total
+Snapshots:   0 total
+Time:        120.299 s
+Ran all test suites.

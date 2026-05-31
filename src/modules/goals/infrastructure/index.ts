@@ -1,0 +1,1 @@
+export { GoalRepositoryImpl } from './repositories';

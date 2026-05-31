@@ -1,0 +1,900 @@
+// Prisma Schema — Bills API
+// Provider: MariaDB (mysql)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CATALOGS  (tablas de referencia — extensibles sin redesplegar)
+// ─────────────────────────────────────────────────────────────────────────────
+
+// Monedas soportadas. decimalPlaces indica cómo formatear en el presenter.
+// App layer trabaja en unidad mínima (centavos para PEN/USD, yen para JPY).
+model Currency {
+  code          String    @id @db.VarChar(3)   // "PEN", "USD", "EUR"
+  name          String                          // "Sol peruano", "US Dollar"
+  symbol        String    @db.VarChar(5)        // "S/.", "$", "€"
+  decimalPlaces Int       @default(2) @map("decimal_places")
+  isActive      Boolean   @default(true) @map("is_active")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  deletedAt     DateTime? @map("deleted_at")
+
+  workspaces Workspace[]
+  accounts   Account[]
+
+  @@map("currencies")
+}
+
+// Bancos y billeteras digitales. FK desde accounts para futura sync bancaria.
+model FinancialInstitution {
+  id          String              @id @default(cuid())
+  name        String                               // "BCP", "Yape", "PayPal"
+  type        FinancialInstitutionType
+  countryCode String              @map("country_code") @db.VarChar(2) // "PE", "US", "GL"
+  logoUrl     String?             @map("logo_url") @db.VarChar(512)
+  isActive    Boolean             @default(true) @map("is_active")
+  createdAt   DateTime            @default(now()) @map("created_at")
+  deletedAt   DateTime?           @map("deleted_at")
+
+  accounts Account[]
+
+  @@unique([name, countryCode])
+  @@map("financial_institutions")
+}
+
+enum FinancialInstitutionType {
+  BANK
+  DIGITAL_WALLET
+  OTHER
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// AUTH & USERS
+// ─────────────────────────────────────────────────────────────────────────────
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum Theme {
+  DARK
+  LIGHT
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  passwordHash  String?   @map("password_hash")
+  name          String
+  avatarUrl     String?   @map("avatar_url")
+  avatarColor   String?   @map("avatar_color") @db.VarChar(7)
+  isActive      Boolean   @default(true) @map("is_active")
+  role          UserRole  @default(USER)
+  theme         Theme     @default(DARK)
+  // OTP (email one-time password)
+  otpHash       String?   @map("otp_hash") @db.VarChar(256)
+  otpExpiresAt  DateTime? @map("otp_expires_at")
+  // TOTP (authenticator app 2FA)
+  totpSecret    String?   @map("totp_secret") @db.VarChar(256)
+  isTotpEnabled Boolean   @default(false) @map("is_totp_enabled")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+  deletedAt     DateTime? @map("deleted_at")
+
+  subscription                 Subscription?
+  paymentMethods               PaymentMethod[]
+  paymentTransactions          PaymentTransaction[]
+  workspaceMembers             WorkspaceMember[]
+  workspaceInvites             WorkspaceInvitation[]
+  createdTransactions          Transaction[]           @relation("TransactionCreatedBy")
+  createdRecurringTransactions RecurringTransaction[]  @relation("RecurringCreatedBy")
+  refreshTokens                RefreshToken[]
+  auditLogs                    AuditLog[]
+  passkeyCredentials           PasskeyCredential[]
+  createdMilestones            Milestone[]             @relation("MilestoneCreatedBy")
+
+  @@map("users")
+}
+
+model DeletedUserAudit {
+  id             String   @id @default(cuid())
+  originalUserId String   @map("original_user_id")
+  email          String
+  name           String
+  deletedAt      DateTime @map("deleted_at")
+  reregisteredAt DateTime @default(now()) @map("reregistered_at")
+
+  @@map("deleted_users_audit")
+}
+
+model RefreshToken {
+  id        String   @id @default(cuid())
+  token     String   @unique @db.VarChar(512)
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("refresh_tokens")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SUBSCRIPTIONS  (servicio de pago)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Subscription {
+  id                 String             @id @default(cuid())
+  userId             String             @unique @map("user_id")
+  plan               SubscriptionPlan   @default(FREE)
+  status             SubscriptionStatus @default(TRIAL)
+  trialEndsAt        DateTime?          @map("trial_ends_at")
+  currentPeriodStart DateTime?          @map("current_period_start")
+  currentPeriodEnd   DateTime?          @map("current_period_end")
+  cancelledAt        DateTime?          @map("cancelled_at")
+  createdAt          DateTime           @default(now()) @map("created_at")
+  updatedAt          DateTime           @updatedAt @map("updated_at")
+
+  user                User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  planConfig          PlanConfig?         @relation(fields: [plan], references: [plan])
+  paymentTransactions PaymentTransaction[]
+
+  @@map("subscriptions")
+}
+
+// Límites y permisos por plan — modificables desde la DB sin redesplegar
+// -1 en campos numéricos = sin límite
+model PlanConfig {
+  plan                    SubscriptionPlan @id
+  maxWorkspaces           Int              @map("max_workspaces")
+  maxMembersPerWorkspace  Int              @map("max_members_per_workspace")
+  maxAccountsPerWorkspace Int              @map("max_accounts_per_workspace")
+  historyMonths           Int              @map("history_months") // -1 = todo
+  canExportData           Boolean          @default(false) @map("can_export_data")
+  canUseRecurring         Boolean          @default(false) @map("can_use_recurring")
+  canInviteMembers        Boolean          @default(false) @map("can_invite_members")
+  canViewReports          Boolean          @default(true) @map("can_view_reports")
+  canManageContacts       Boolean          @default(true) @map("can_manage_contacts")
+  displayName             String           @map("display_name")
+  monthlyPriceCents       Int              @map("monthly_price_cents") // en centavos
+  yearlyPriceCents        Int              @map("yearly_price_cents")
+  createdAt               DateTime         @default(now()) @map("created_at")
+  updatedAt               DateTime         @updatedAt @map("updated_at")
+
+  subscriptions Subscription[]
+
+  @@map("plan_configs")
+}
+
+enum SubscriptionPlan {
+  FREE
+  BASIC
+  PRO
+}
+
+enum SubscriptionStatus {
+  TRIAL
+  ACTIVE
+  PAST_DUE
+  CANCELLED
+  EXPIRED
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// PAYMENTS  (métodos de pago, transacciones, webhooks)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model PaymentMethod {
+  id              String          @id @default(cuid())
+  userId          String          @map("user_id")
+  provider        PaymentProvider
+  cardLast4       String?         @map("card_last_4") @db.VarChar(4)
+  cardBrand       String?         @map("card_brand")
+  phoneNumber     String?         @map("phone_number") @db.VarChar(20)
+  providerTokenId String          @map("provider_token_id") @db.VarChar(256)
+  isDefault       Boolean         @default(false) @map("is_default")
+  expiresAt       DateTime?       @map("expires_at")
+  createdAt       DateTime        @default(now()) @map("created_at")
+  updatedAt       DateTime        @updatedAt @map("updated_at")
+  deletedAt       DateTime?       @map("deleted_at")
+
+  user                User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  paymentTransactions PaymentTransaction[]
+
+  @@unique([userId, provider, providerTokenId])
+  @@map("payment_methods")
+}
+
+enum PaymentProvider {
+  CULQI
+  NIUBIZ
+  MANUAL
+}
+
+model PaymentTransaction {
+  id                    String          @id @default(cuid())
+  userId                String          @map("user_id")
+  subscriptionId        String?         @map("subscription_id")
+  paymentMethodId       String?         @map("payment_method_id")
+  provider              PaymentProvider
+  amountCents           Int             @map("amount_cents")
+  currency              String          @default("PEN") @db.VarChar(3)
+  status                PaymentStatus   @default(PENDING)
+  description           String
+  providerTransactionId String?         @map("provider_transaction_id") @db.VarChar(256)
+  providerReference     String?         @map("provider_reference") @db.VarChar(256)
+  webhookEventId        String?         @map("webhook_event_id") @db.VarChar(256)
+  webhookData           Json?
+  failureReason         String?         @map("failure_reason") @db.Text
+  metadata              Json?
+  createdAt             DateTime        @default(now()) @map("created_at")
+  processedAt           DateTime?       @map("processed_at")
+  updatedAt             DateTime        @updatedAt @map("updated_at")
+
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subscription  Subscription?  @relation(fields: [subscriptionId], references: [id], onDelete: SetNull)
+  paymentMethod PaymentMethod? @relation(fields: [paymentMethodId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([subscriptionId])
+  @@index([status, createdAt])
+  @@index([providerTransactionId])
+  @@map("payment_transactions")
+}
+
+enum PaymentStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  FAILED
+  REFUNDED
+  CANCELLED
+}
+
+model WebhookLog {
+  id          String          @id @default(cuid())
+  provider    PaymentProvider
+  eventType   String          @db.VarChar(100)
+  eventId     String?         @map("event_id") @db.VarChar(256)
+  payload     Json
+  processed   Boolean         @default(false)
+  error       String?         @db.Text
+  retryCount  Int             @default(0) @map("retry_count")
+  receivedAt  DateTime        @default(now()) @map("received_at")
+  processedAt DateTime?       @map("processed_at")
+  createdAt   DateTime        @default(now()) @map("created_at")
+  updatedAt   DateTime        @updatedAt @map("updated_at")
+
+  @@unique([provider, eventId])
+  @@index([provider, processed, receivedAt])
+  @@index([processed])
+  @@map("webhook_logs")
+}
+
+model ProviderConfig {
+  id                      String          @id @default(cuid())
+  provider                PaymentProvider @unique
+  apiKeyEncrypted         String          @map("api_key_encrypted") @db.Text
+  publishableKeyEncrypted String          @map("publishable_key_encrypted") @db.Text
+  webhookSecretEncrypted  String          @map("webhook_secret_encrypted") @db.Text
+  isActive                Boolean         @default(true) @map("is_active")
+  createdAt               DateTime        @default(now()) @map("created_at")
+  updatedAt               DateTime        @updatedAt @map("updated_at")
+
+  @@map("provider_configs")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// WORKSPACES
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Workspace {
+  id                String    @id @default(cuid())
+  name              String
+  defaultCurrency   String    @default("PEN") @map("default_currency") @db.VarChar(3)
+  description       String?   @db.Text
+  isActive          Boolean   @default(true) @map("is_active")
+  // Safe-to-spend: peso relativo de fines de semana vs días laborales (ej: 1.5 = gasta 50% más en fds)
+  weekendMultiplier  Decimal   @default(1.0) @map("weekend_multiplier") @db.Decimal(3, 2)
+  monthlyBudget      Decimal?  @map("monthly_budget") @db.Decimal(15, 2)
+  setupCompletedAt   DateTime? @map("setup_completed_at")
+  createdAt          DateTime  @default(now()) @map("created_at")
+  updatedAt          DateTime  @updatedAt @map("updated_at")
+  deletedAt          DateTime? @map("deleted_at")
+
+  currency       Currency              @relation(fields: [defaultCurrency], references: [code])
+  members        WorkspaceMember[]
+  invitations    WorkspaceInvitation[]
+  accounts       Account[]
+  categoryGroups CategoryGroup[]
+  categories     Category[]
+  contacts       Contact[]
+  transactions   Transaction[]
+  recurringTxs   RecurringTransaction[]
+  dailySnapshots DailySnapshot[]
+  milestones     Milestone[]
+  goals          Goal[]
+
+  @@map("workspaces")
+}
+
+// Soft-delete: al remover un miembro se setea deletedAt.
+// La unicidad activa (workspaceId + userId sin deletedAt) se garantiza
+// en application layer — Prisma/MySQL no soporta partial unique indexes.
+model WorkspaceMember {
+  id          String        @id @default(cuid())
+  workspaceId String        @map("workspace_id")
+  userId      String        @map("user_id")
+  role        WorkspaceRole @default(MEMBER)
+  joinedAt    DateTime      @default(now()) @map("joined_at")
+  deletedAt   DateTime?     @map("deleted_at")
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([workspaceId, userId])
+  @@map("workspace_members")
+}
+
+model WorkspaceInvitation {
+  id          String           @id @default(cuid())
+  workspaceId String           @map("workspace_id")
+  invitedById String           @map("invited_by_id")
+  email       String
+  role        WorkspaceRole    @default(MEMBER)
+  token       String           @unique @db.VarChar(256)
+  status      InvitationStatus @default(PENDING)
+  expiresAt   DateTime         @map("expires_at")
+  createdAt   DateTime         @default(now()) @map("created_at")
+  deletedAt   DateTime?        @map("deleted_at")
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  invitedBy User      @relation(fields: [invitedById], references: [id])
+
+  @@index([workspaceId, email, status])
+  @@map("workspace_invitations")
+}
+
+enum WorkspaceRole {
+  OWNER  // creador — puede eliminar el workspace y gestionar todo
+  ADMIN  // puede invitar/remover miembros y cambiar roles
+  MEMBER // puede crear y editar transacciones y cuentas
+  VIEWER // solo lectura
+}
+
+enum InvitationStatus {
+  PENDING
+  ACCEPTED
+  DECLINED
+  EXPIRED
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// ACCOUNTS  (cuentas financieras: efectivo, bancos, tarjetas, etc.)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Account {
+  id              String      @id @default(cuid())
+  workspaceId     String      @map("workspace_id")
+  name            String                           // "BCP Ahorros", "Efectivo casa"
+  type            AccountType
+  currencyCode    String      @default("PEN") @map("currency_code") @db.VarChar(3)
+  institutionId   String?     @map("institution_id")
+  // Saldos: DB guarda Decimal (ej: 99.00), app trabaja en centavos (9900)
+  initialBalance  Decimal     @default(0) @map("initial_balance") @db.Decimal(15, 2)
+  currentBalance  Decimal     @default(0) @map("current_balance") @db.Decimal(15, 2)
+  // Solo CREDIT_CARD: límite de crédito
+  creditLimit     Decimal?    @map("credit_limit") @db.Decimal(15, 2)
+  // Últimos 4 dígitos — para identificar cuenta real (futura sync con Fintoc)
+  accountNumber   String?     @map("account_number") @db.VarChar(20)
+  color           String?     @db.VarChar(7)       // "#3B82F6"
+  icon            String?     @db.VarChar(50)
+  sortOrder       Int         @default(0) @map("sort_order")
+  isActive        Boolean     @default(true) @map("is_active")
+  createdAt       DateTime    @default(now()) @map("created_at")
+  updatedAt       DateTime    @updatedAt @map("updated_at")
+  deletedAt       DateTime?   @map("deleted_at")
+
+  workspace   Workspace            @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  currency    Currency             @relation(fields: [currencyCode], references: [code])
+  institution FinancialInstitution? @relation(fields: [institutionId], references: [id])
+  entries     AccountEntry[]
+  snapshots   AccountBalance[]
+  recurringTransactions   RecurringTransaction[] @relation("RecurringFromAccount")
+  recurringToTransactions RecurringTransaction[] @relation("RecurringToAccount")
+  milestones  Milestone[]
+
+  @@map("accounts")
+}
+
+enum AccountType {
+  CASH            // efectivo en mano
+  BANK_CHECKING   // cuenta corriente
+  BANK_SAVINGS    // cuenta de ahorros
+  CREDIT_CARD     // tarjeta de crédito (currentBalance negativo = deuda)
+  DIGITAL_WALLET  // Yape, Plin, PayPal
+  INVESTMENT      // inversiones (Fase 6)
+  OTHER
+}
+
+// Snapshot diario del saldo — permite graficar evolución histórica
+model AccountBalance {
+  id        String    @id @default(cuid())
+  accountId String    @map("account_id")
+  date      DateTime  @db.Date
+  balance   Decimal   @db.Decimal(15, 2)
+  createdAt DateTime  @default(now()) @map("created_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  account Account @relation(fields: [accountId], references: [id], onDelete: Cascade)
+
+  @@unique([accountId, date])
+  @@index([date, accountId])
+  @@map("account_balances")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CATEGORIES
+// ─────────────────────────────────────────────────────────────────────────────
+
+model CategoryGroup {
+  id          String    @id @default(cuid())
+  workspaceId String    @map("workspace_id")
+  name        String
+  color       String?   @db.VarChar(7)
+  sortOrder   Int       @default(0) @map("sort_order")
+  isIncome    Boolean   @default(false) @map("is_income")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  deletedAt   DateTime? @map("deleted_at")
+
+  workspace  Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  categories Category[]
+
+  @@map("category_groups")
+}
+
+model Category {
+  id          String       @id @default(cuid())
+  workspaceId String       @map("workspace_id")
+  groupId     String?      @map("group_id")
+  name        String
+  type        CategoryType
+  icon        String?      @db.VarChar(50)
+  color       String?      @db.VarChar(7)
+  sortOrder   Int          @default(0) @map("sort_order")
+  isSystem    Boolean      @default(false) @map("is_system")
+  createdAt   DateTime     @default(now()) @map("created_at")
+  updatedAt   DateTime     @updatedAt @map("updated_at")
+  deletedAt   DateTime?    @map("deleted_at")
+
+  workspace             Workspace              @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  group                 CategoryGroup?         @relation(fields: [groupId], references: [id])
+  transactions          Transaction[]
+  recurringTransactions RecurringTransaction[]
+  milestones            Milestone[]
+
+  @@map("categories")
+}
+
+enum CategoryType {
+  EXPENSE
+  INCOME
+  TRANSFER
+  LOAN
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CONTACTS
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Contact {
+  id             String    @id @default(cuid())
+  workspaceId    String    @map("workspace_id")
+  name           String
+  notes          String?   @db.Text
+  currentBalance Decimal   @default(0) @map("current_balance") @db.Decimal(15, 2)
+  openingDebt    Int?      @map("opening_debt")
+  // positivo = nos deben, negativo = les debemos (aplica a currentBalance y openingDebt)
+  createdAt      DateTime  @default(now()) @map("created_at")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+  deletedAt      DateTime? @map("deleted_at")
+
+  workspace             Workspace              @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  transactions          Transaction[]
+  loanRecords           LoanRecord[]
+  recurringTransactions RecurringTransaction[]
+
+  @@map("contacts")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TRANSACTIONS
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Transaction {
+  id           String          @id @default(cuid())
+  workspaceId  String          @map("workspace_id")
+  date         DateTime        @db.Date
+  description  String
+  comment      String?         @db.Text
+  type         TransactionType
+  categoryId   String?         @map("category_id")
+  contactId    String?         @map("contact_id")
+  createdById  String          @map("created_by_id")
+  isReconciled Boolean         @default(false) @map("is_reconciled")
+  recurringId  String?         @map("recurring_id")
+  // Ghost Edit: registro de anulación oculto vinculado al original
+  reversalOfId String?         @map("reversal_of_id")
+  isHidden     Boolean         @default(false) @map("is_hidden")
+  createdAt    DateTime        @default(now()) @map("created_at")
+  updatedAt    DateTime        @updatedAt @map("updated_at")
+  deletedAt    DateTime?       @map("deleted_at")
+
+  workspace  Workspace             @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  category   Category?             @relation(fields: [categoryId], references: [id])
+  contact    Contact?              @relation(fields: [contactId], references: [id])
+  createdBy  User                  @relation("TransactionCreatedBy", fields: [createdById], references: [id])
+  recurring  RecurringTransaction? @relation(fields: [recurringId], references: [id])
+  reversalOf Transaction?          @relation("TransactionReversal", fields: [reversalOfId], references: [id])
+  reversals  Transaction[]         @relation("TransactionReversal")
+
+  accountEntries AccountEntry[]
+  loanRecords    LoanRecord[]
+
+  @@index([workspaceId, date])
+  @@index([workspaceId, categoryId])
+  @@index([workspaceId, contactId])
+  @@index([workspaceId, createdById])
+  @@index([deletedAt, workspaceId])
+  @@index([workspaceId, isHidden])
+  @@map("transactions")
+}
+
+enum TransactionType {
+  EXPENSE
+  INCOME
+  TRANSFER
+  LOAN_GIVEN
+  LOAN_RECEIVED
+  LOAN_REPAYMENT
+  DEBT_REPAYMENT
+}
+
+// Movimiento por cuenta dentro de una transacción (doble entrada)
+model AccountEntry {
+  id             String   @id @default(cuid())
+  transactionId  String   @map("transaction_id")
+  accountId      String   @map("account_id")
+  transferAmount Decimal? @map("transfer_amount") @db.Decimal(15, 2)
+  loanAmount     Decimal? @map("loan_amount") @db.Decimal(15, 2)
+  incomeAmount   Decimal? @map("income_amount") @db.Decimal(15, 2)
+  expenseAmount  Decimal? @map("expense_amount") @db.Decimal(15, 2)
+  runningBalance Decimal  @map("running_balance") @db.Decimal(15, 2)
+  createdAt      DateTime @default(now()) @map("created_at")
+  deletedAt      DateTime? @map("deleted_at")
+
+  transaction Transaction @relation(fields: [transactionId], references: [id], onDelete: Cascade)
+  account     Account     @relation(fields: [accountId], references: [id])
+
+  @@index([transactionId])
+  @@index([accountId])
+  @@index([accountId, runningBalance])
+  @@map("account_entries")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// LOAN RECORDS
+// ─────────────────────────────────────────────────────────────────────────────
+
+model LoanRecord {
+  id             String    @id @default(cuid())
+  contactId      String    @map("contact_id")
+  transactionId  String    @map("transaction_id")
+  description    String
+  amount         Decimal   @db.Decimal(15, 2)
+  // positivo = ingreso (nos pagan), negativo = egreso (prestamos)
+  runningBalance Decimal   @map("running_balance") @db.Decimal(15, 2)
+  createdAt      DateTime  @default(now()) @map("created_at")
+  deletedAt      DateTime? @map("deleted_at")
+
+  contact     Contact     @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  transaction Transaction @relation(fields: [transactionId], references: [id])
+
+  @@index([contactId])
+  @@index([transactionId])
+  @@map("loan_records")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// RECURRING TRANSACTIONS
+// ─────────────────────────────────────────────────────────────────────────────
+
+model RecurringTransaction {
+  id          String             @id @default(cuid())
+  workspaceId String             @map("workspace_id")
+  description String
+  type        TransactionType
+  amount      Decimal            @db.Decimal(15, 2)
+  accountId   String             @map("account_id")
+  toAccountId String?            @map("to_account_id")
+  categoryId  String?            @map("category_id")
+  contactId   String?            @map("contact_id")
+  createdById String             @map("created_by_id")
+  frequency   RecurringFrequency
+  interval    Int                @default(1)
+  startDate   DateTime           @map("start_date") @db.Date
+  endDate     DateTime?          @map("end_date") @db.Date
+  lastRunAt   DateTime?          @map("last_run_at")
+  nextRunAt   DateTime           @map("next_run_at") @db.Date
+  isActive    Boolean            @default(true) @map("is_active")
+  createdAt   DateTime           @default(now()) @map("created_at")
+  updatedAt   DateTime           @updatedAt @map("updated_at")
+  deletedAt   DateTime?          @map("deleted_at")
+
+  workspace   Workspace     @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  account     Account       @relation("RecurringFromAccount", fields: [accountId], references: [id])
+  toAccount   Account?      @relation("RecurringToAccount", fields: [toAccountId], references: [id])
+  category    Category?     @relation(fields: [categoryId], references: [id])
+  contact     Contact?      @relation(fields: [contactId], references: [id])
+  createdBy   User          @relation("RecurringCreatedBy", fields: [createdById], references: [id])
+  transactions Transaction[]
+
+  @@index([isActive, nextRunAt])
+  @@map("recurring_transactions")
+}
+
+enum RecurringFrequency {
+  DAILY
+  WEEKLY
+  BIWEEKLY
+  MONTHLY
+  YEARLY
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DAILY SNAPSHOTS
+// ─────────────────────────────────────────────────────────────────────────────
+
+model DailySnapshot {
+  id             String    @id @default(cuid())
+  workspaceId    String    @map("workspace_id")
+  date           DateTime  @db.Date
+  totalBalance   Decimal   @map("total_balance") @db.Decimal(15, 2)
+  dailyDiff      Decimal   @map("daily_diff") @db.Decimal(15, 2)
+  estimatedTotal Decimal?  @map("estimated_total") @db.Decimal(15, 2)
+  createdAt      DateTime  @default(now()) @map("created_at")
+  deletedAt      DateTime? @map("deleted_at")
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  @@unique([workspaceId, date])
+  @@index([date, workspaceId])
+  @@map("daily_snapshots")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// AUDIT LOG
+// ─────────────────────────────────────────────────────────────────────────────
+
+model AuditLog {
+  id          String      @id @default(cuid())
+  userId      String      @map("user_id")
+  workspaceId String?     @map("workspace_id")
+  action      AuditAction
+  entityType  String?     @map("entity_type")
+  entityId    String?     @map("entity_id")
+  metadata    Json?
+  ipAddress   String?     @map("ip_address") @db.VarChar(45)
+  userAgent   String?     @map("user_agent") @db.VarChar(512)
+  createdAt   DateTime    @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([workspaceId, createdAt])
+  @@index([action, createdAt])
+  @@map("audit_logs")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// GOALS (METAS DE AHORRO)
+// ─────────────────────────────────────────────────────────────────────────────
+
+enum GoalType {
+  VACATION
+  EMERGENCY_FUND
+  PURCHASE
+  EDUCATION
+  DEBT_PAYOFF
+  NET_WORTH
+  RETIREMENT
+  CUSTOM
+}
+
+enum GoalStatus {
+  ACTIVE
+  PAUSED
+  COMPLETED
+  ABANDONED
+}
+
+model Goal {
+  id                 String     @id @default(cuid())
+  workspaceId        String     @map("workspace_id")
+  name               String
+  emoji              String?
+  color              String?    @db.VarChar(7)
+  type               GoalType   @default(CUSTOM)
+  status             GoalStatus @default(ACTIVE)
+  priority           Int        @default(0)
+  targetAmountCents  Int        @map("target_amount_cents")
+  targetDate         DateTime?  @db.Date @map("target_date")
+  monthlyTargetCents Int?       @map("monthly_target_cents")
+  linkedAccountId    String?    @map("linked_account_id")
+  notes              String?    @db.Text
+  createdAt          DateTime   @default(now()) @map("created_at")
+  updatedAt          DateTime   @updatedAt @map("updated_at")
+  deletedAt          DateTime?  @map("deleted_at")
+
+  workspace Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  entries   GoalEntry[]
+
+  @@index([workspaceId, deletedAt])
+  @@map("goals")
+}
+
+model GoalEntry {
+  id              String    @id @default(cuid())
+  goalId          String    @map("goal_id")
+  amountCents     Int       @map("amount_cents")
+  date            DateTime  @db.Date
+  note            String?   @db.Text
+  sourceAccountId String?   @map("source_account_id")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  deletedAt       DateTime? @map("deleted_at")
+
+  goal Goal @relation(fields: [goalId], references: [id], onDelete: Cascade)
+
+  @@index([goalId, deletedAt])
+  @@map("goal_entries")
+}
+
+enum AuditAction {
+  LOGIN
+  LOGOUT
+  LOGIN_FAILED
+  PASSWORD_CHANGED
+  TOKEN_REFRESHED
+  OTP_SENT
+  OTP_VERIFIED
+  TOTP_ENABLED
+  TOTP_DISABLED
+  PASSKEY_REGISTERED
+  PASSKEY_REMOVED
+  USER_CREATED
+  USER_UPDATED
+  USER_DELETED
+  SUBSCRIPTION_CREATED
+  SUBSCRIPTION_UPGRADED
+  SUBSCRIPTION_DOWNGRADED
+  SUBSCRIPTION_CANCELLED
+  SUBSCRIPTION_EXPIRED
+  WORKSPACE_CREATED
+  WORKSPACE_UPDATED
+  WORKSPACE_DELETED
+  MEMBER_INVITED
+  MEMBER_JOINED
+  MEMBER_REMOVED
+  MEMBER_ROLE_CHANGED
+  ACCOUNT_CREATED
+  ACCOUNT_UPDATED
+  ACCOUNT_DELETED
+  TRANSACTION_CREATED
+  TRANSACTION_UPDATED
+  TRANSACTION_GHOST_EDITED
+  TRANSACTION_DELETED
+  CATEGORY_CREATED
+  CATEGORY_UPDATED
+  CATEGORY_DELETED
+  CONTACT_CREATED
+  CONTACT_UPDATED
+  CONTACT_DELETED
+  MILESTONE_CREATED
+  MILESTONE_UPDATED
+  MILESTONE_DELETED
+  EXCHANGE_RATE_SET
+  DATA_EXPORTED
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// MILESTONES  (compromisos financieros futuros — afectan Safe to Spend)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Milestone {
+  id          String    @id @default(cuid())
+  workspaceId String    @map("workspace_id")
+  description String
+  amountCents Decimal   @db.Decimal(15, 2)
+  targetDate  DateTime  @map("target_date") @db.Date
+  accountId   String?   @map("account_id")
+  categoryId  String?   @map("category_id")
+  createdById String    @map("created_by_id")
+  isPaid      Boolean   @default(false) @map("is_paid")
+  paidAt      DateTime? @map("paid_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  deletedAt   DateTime? @map("deleted_at")
+
+  workspace  Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  account    Account?   @relation(fields: [accountId], references: [id])
+  category   Category?  @relation(fields: [categoryId], references: [id])
+  createdBy  User       @relation("MilestoneCreatedBy", fields: [createdById], references: [id])
+
+  @@index([workspaceId, targetDate])
+  @@index([workspaceId, isPaid])
+  @@map("milestones")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// EXCHANGE RATES
+// ─────────────────────────────────────────────────────────────────────────────
+
+model ExchangeRate {
+  id           String   @id @default(cuid())
+  fromCurrency String   @map("from_currency") @db.VarChar(3)
+  toCurrency   String   @map("to_currency") @db.VarChar(3)
+  rate         Decimal  @db.Decimal(18, 8)
+  date         DateTime @db.Date
+  source       String   @default("MANUAL") @db.VarChar(50)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@unique([fromCurrency, toCurrency, date])
+  @@index([fromCurrency, toCurrency, date])
+  @@map("exchange_rates")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// PASSKEYS  (WebAuthn / biometría)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model PasskeyCredential {
+  id           String    @id @default(cuid())
+  userId       String    @map("user_id")
+  credentialId String    @unique @map("credential_id") @db.VarChar(1024)
+  publicKey    Bytes     @map("public_key")
+  counter      BigInt    @default(0)
+  deviceType   String    @map("device_type") @db.VarChar(32)
+  backedUp     Boolean   @default(false) @map("backed_up")
+  transports   String?   @db.VarChar(256) // JSON array: ["internal","hybrid"]
+  name         String?   @db.VarChar(100) // nombre amigable (ej: "iPhone de Juan")
+  createdAt    DateTime  @default(now()) @map("created_at")
+  lastUsedAt   DateTime? @map("last_used_at")
+  deletedAt    DateTime? @map("deleted_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("passkey_credentials")
+}
+
+// Challenges temporales para el handshake WebAuthn (~60 seg de vida)
+model WebAuthnChallenge {
+  id        String   @id @default(cuid())
+  userId    String?  @map("user_id")
+  challenge String   @unique @db.VarChar(512)
+  type      String   @db.VarChar(20) // "registration" | "authentication"
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([challenge])
+  @@index([expiresAt])
+  @@map("webauthn_challenges")
+}
